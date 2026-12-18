@@ -1,0 +1,603 @@
+"tissue","model","metabolite","selection_frequency"
+"plasma","metabolites","glutaric acid",1
+"plasma","metabolites","nicotinamide",1
+"plasma","metabolites","oxoproline",1
+"plasma","metabolites","2-ketoisocaproic acid",0.98
+"plasma","metabolites","squalene",0.96
+"plasma","metabolites","threonic acid",0.96
+"plasma","metabolites","heptadecanoic acid",0.83
+"plasma","metabolites","taurine",0.82
+"plasma","metabolites","trans-4-hydroxyproline",0.82
+"plasma","metabolites","3-aminoisobutyric acid",0.81
+"plasma","metabolites","N-acetylglycine NIST",0.81
+"plasma","metabolites","stearic acid",0.8
+"plasma","metabolites","glutamic acid",0.79
+"plasma","metabolites","alanine",0.78
+"plasma","metabolites","leucine",0.77
+"plasma","metabolites","shikimic acid",0.75
+"plasma","metabolites","hydroxylamine",0.73
+"plasma","metabolites","lyxitol",0.73
+"plasma","metabolites","lactamide",0.72
+"plasma","metabolites","maltose 1",0.72
+"plasma","metabolites","tocopherol gamma-",0.72
+"plasma","metabolites","glucose",0.71
+"plasma","metabolites","proline",0.71
+"plasma","metabolites","maleimide",0.7
+"plasma","metabolites","sucrose",0.7
+"plasma","metabolites","tocopherol alpha-",0.7
+"plasma","metabolites","mannose",0.69
+"plasma","metabolites","indole-3-acetate",0.67
+"plasma","metabolites","3-phosphoglycerate",0.65
+"plasma","metabolites","aspartic acid",0.65
+"plasma","metabolites","glycerol-3-galactoside",0.64
+"plasma","metabolites","N-acetyl-5-hydroxytryptamine",0.64
+"plasma","metabolites","cysteine",0.62
+"plasma","metabolites","behenic acid",0.61
+"plasma","metabolites","isocitric acid",0.61
+"plasma","metabolites","valine",0.6
+"plasma","metabolites","aminomalonate",0.58
+"plasma","metabolites","alpha-ketoglutarate",0.56
+"plasma","metabolites","hypoxanthine",0.56
+"plasma","metabolites","n-acetylglutamate",0.56
+"plasma","metabolites","dodecanol",0.55
+"plasma","metabolites","pyruvic acid",0.53
+"plasma","metabolites","pseudo uridine",0.52
+"plasma","metabolites","2-hydroxyglutaric acid",0.49
+"plasma","metabolites","isothreonic acid 1",0.49
+"plasma","metabolites","phenylalanine",0.49
+"plasma","metabolites","1-monostearin",0.47
+"plasma","metabolites","phosphoethanolamine",0.46
+"plasma","metabolites","serine",0.45
+"plasma","metabolites","2-hydroxyvaleric acid",0.44
+"plasma","metabolites","linoleic acid",0.44
+"plasma","metabolites","pipecolinic acid",0.44
+"plasma","metabolites","p-cresol",0.43
+"plasma","metabolites","ribose",0.41
+"plasma","metabolites","tyrosine",0.4
+"plasma","metabolites","N-methylalanine",0.35
+"plasma","metabolites","ribitol",0.35
+"plasma","metabolites","fumaric acid",0.33
+"plasma","metabolites","isoleucine",0.31
+"plasma","metabolites","octadecanol",0.31
+"plasma","metabolites","sorbitol",0.31
+"plasma","metabolites","xylose",0.31
+"plasma","metabolites","2-hydroxybutanoic acid",0.3
+"plasma","metabolites","levoglucosan",0.3
+"plasma","metabolites","oxalic acid",0.29
+"plasma","metabolites","alloxanoic acid NIST",0.27
+"plasma","metabolites","xylulose NIST",0.26
+"plasma","metabolites","3-hydroxybutyric acid",0.25
+"plasma","metabolites","parabanic acid NIST",0.25
+"plasma","metabolites","azelaic acid",0.24
+"plasma","metabolites","N-acetylornithine",0.24
+"plasma","metabolites","oleic acid",0.24
+"plasma","metabolites","lauric acid",0.23
+"plasma","metabolites","malic acid",0.23
+"plasma","metabolites","asparagine",0.22
+"plasma","metabolites","palmitoleic acid",0.22
+"plasma","metabolites","pelargonic acid",0.22
+"plasma","metabolites","uric acid",0.22
+"plasma","metabolites","2,3-dihydroxybutanoic acid NIST",0.22
+"plasma","metabolites","glycine",0.21
+"plasma","metabolites","hippuric acid",0.21
+"plasma","metabolites","ribonic acid",0.21
+"plasma","metabolites","glycolic acid",0.2
+"plasma","metabolites","1,5-anhydroglucitol",0.18
+"plasma","metabolites","citrulline",0.17
+"plasma","metabolites","lactic acid",0.17
+"plasma","metabolites","methionine sulfoxide",0.17
+"plasma","metabolites","caprylic acid",0.16
+"plasma","metabolites","glyceric acid",0.16
+"plasma","metabolites","1-monopalmitin",0.15
+"plasma","metabolites","citric acid",0.15
+"plasma","metabolites","ethanolamine",0.15
+"plasma","metabolites","myo-inositol",0.15
+"plasma","metabolites","urea",0.15
+"plasma","metabolites","1-monoolein",0.14
+"plasma","metabolites","capric acid",0.14
+"plasma","metabolites","cholesterol",0.14
+"plasma","metabolites","conduritol-beta-epoxide",0.14
+"plasma","metabolites","fucose 1",0.14
+"plasma","metabolites","hexuronic acid",0.14
+"plasma","metabolites","2,3-dihydroxypyridine",0.14
+"plasma","metabolites","2-deoxytetronic acid",0.13
+"plasma","metabolites","hexitol",0.13
+"plasma","metabolites","mannitol",0.13
+"plasma","metabolites","palmitic acid",0.13
+"plasma","metabolites","threitol",0.13
+"plasma","metabolites","threonine",0.13
+"plasma","metabolites","ornithine 4tms",0.12
+"plasma","metabolites","succinic acid",0.12
+"plasma","metabolites","aconitic acid",0.11
+"plasma","metabolites","quinic acid",0.11
+"plasma","metabolites","glycerol",0.1
+"plasma","metabolites","indole-3-lactate",0.1
+"plasma","metabolites","myristic acid",0.1
+"plasma","metabolites","phenylethylamine",0.1
+"plasma","metabolites","tryptophan",0.1
+"plasma","metabolites","xylitol",0.1
+"plasma","metabolites","cysteine-glycine",0.09
+"plasma","metabolites","fructose",0.09
+"plasma","metabolites","lysine",0.09
+"plasma","metabolites","nicotinic acid",0.09
+"plasma","metabolites","piperidone",0.09
+"plasma","metabolites","benzoic acid",0.08
+"plasma","metabolites","beta-sitosterol",0.08
+"plasma","metabolites","gluconic acid",0.08
+"plasma","metabolites","isoheptadecanoic acid NIST",0.08
+"plasma","metabolites","methionine",0.08
+"plasma","metabolites","phosphate",0.08
+"plasma","metabolites","uridine",0.08
+"plasma","metabolites","adenosine-5-monophosphate",0.07
+"plasma","metabolites","erythritol",0.07
+"plasma","metabolites","lactulose",0.07
+"plasma","metabolites","butane-2,3-diol NIST",0.07
+"plasma","metabolites","2,4-diaminobutyric acid minor1",0.06
+"plasma","metabolites","creatinine",0.06
+"plasma","metabolites","cystine",0.06
+"plasma","metabolites","pyrophosphate",0.05
+"plasma","metabolites","arachidonic acid",0.04
+"plasma","metabolites","hydroxycarbamate NIST",0.04
+"plasma","metabolites","glutamine",0.03
+"plasma","metabolites","histidine",0.03
+"plasma","metabolites","glycerol-alpha-phosphate",0.02
+"plasma","metabolites","beta-alanine",0.01
+"plasma","metabolites_rd","nicotinamide",0.99
+"plasma","metabolites_rd","2-ketoisocaproic acid",0.97
+"plasma","metabolites_rd","oxoproline",0.94
+"plasma","metabolites_rd","glutaric acid",0.9
+"plasma","metabolites_rd","squalene",0.89
+"plasma","metabolites_rd","threonic acid",0.82
+"plasma","metabolites_rd","N-acetylglycine NIST",0.66
+"plasma","metabolites_rd","tocopherol alpha-",0.66
+"plasma","metabolites_rd","taurine",0.65
+"plasma","metabolites_rd","trans-4-hydroxyproline",0.65
+"plasma","metabolites_rd","alanine",0.64
+"plasma","metabolites_rd","stearic acid",0.64
+"plasma","metabolites_rd","3-aminoisobutyric acid",0.63
+"plasma","metabolites_rd","leucine",0.63
+"plasma","metabolites_rd","glutamic acid",0.62
+"plasma","metabolites_rd","proline",0.62
+"plasma","metabolites_rd","valine",0.62
+"plasma","metabolites_rd","heptadecanoic acid",0.61
+"plasma","metabolites_rd","lactamide",0.59
+"plasma","metabolites_rd","maltose 1",0.59
+"plasma","metabolites_rd","shikimic acid",0.59
+"plasma","metabolites_rd","mannose",0.56
+"plasma","metabolites_rd","sucrose",0.56
+"plasma","metabolites_rd","behenic acid",0.54
+"plasma","metabolites_rd","glucose",0.53
+"plasma","metabolites_rd","hypoxanthine",0.52
+"plasma","metabolites_rd","cholesterol",0.51
+"plasma","metabolites_rd","hydroxylamine",0.51
+"plasma","metabolites_rd","isothreonic acid 1",0.49
+"plasma","metabolites_rd","lyxitol",0.48
+"plasma","metabolites_rd","aspartic acid",0.46
+"plasma","metabolites_rd","isocitric acid",0.43
+"plasma","metabolites_rd","cysteine",0.41
+"plasma","metabolites_rd","glycerol-3-galactoside",0.39
+"plasma","metabolites_rd","p-cresol",0.38
+"plasma","metabolites_rd","tocopherol gamma-",0.37
+"plasma","metabolites_rd","phenylalanine",0.36
+"plasma","metabolites_rd","3-phosphoglycerate",0.35
+"plasma","metabolites_rd","pyruvic acid",0.35
+"plasma","metabolites_rd","ribitol",0.34
+"plasma","metabolites_rd","alpha-ketoglutarate",0.33
+"plasma","metabolites_rd","maleimide",0.33
+"plasma","metabolites_rd","n-acetylglutamate",0.33
+"plasma","metabolites_rd","tyrosine",0.33
+"plasma","metabolites_rd","aminomalonate",0.32
+"plasma","metabolites_rd","dodecanol",0.31
+"plasma","metabolites_rd","pseudo uridine",0.31
+"plasma","metabolites_rd","2-hydroxyvaleric acid",0.29
+"plasma","metabolites_rd","3-hydroxybutyric acid",0.28
+"plasma","metabolites_rd","N-acetyl-5-hydroxytryptamine",0.28
+"plasma","metabolites_rd","palmitoleic acid",0.28
+"plasma","metabolites_rd","hippuric acid",0.27
+"plasma","metabolites_rd","lauric acid",0.27
+"plasma","metabolites_rd","glycine",0.25
+"plasma","metabolites_rd","1-monostearin",0.22
+"plasma","metabolites_rd","phosphoethanolamine",0.22
+"plasma","metabolites_rd","2-hydroxybutanoic acid",0.21
+"plasma","metabolites_rd","serine",0.21
+"plasma","metabolites_rd","indole-3-acetate",0.2
+"plasma","metabolites_rd","isoleucine",0.2
+"plasma","metabolites_rd","pipecolinic acid",0.19
+"plasma","metabolites_rd","2-hydroxyglutaric acid",0.18
+"plasma","metabolites_rd","sorbitol",0.18
+"plasma","metabolites_rd","levoglucosan",0.15
+"plasma","metabolites_rd","octadecanol",0.15
+"plasma","metabolites_rd","xylulose NIST",0.15
+"plasma","metabolites_rd","caprylic acid",0.14
+"plasma","metabolites_rd","fumaric acid",0.14
+"plasma","metabolites_rd","ribonic acid",0.14
+"plasma","metabolites_rd","N-methylalanine",0.13
+"plasma","metabolites_rd","pelargonic acid",0.12
+"plasma","metabolites_rd","azelaic acid",0.11
+"plasma","metabolites_rd","malic acid",0.1
+"plasma","metabolites_rd","myristic acid",0.1
+"plasma","metabolites_rd","N-acetylornithine",0.1
+"plasma","metabolites_rd","oxalic acid",0.1
+"plasma","metabolites_rd","ribose",0.1
+"plasma","metabolites_rd","xylitol",0.1
+"plasma","metabolites_rd","xylose",0.1
+"plasma","metabolites_rd","glycolic acid",0.09
+"plasma","metabolites_rd","linoleic acid",0.09
+"plasma","metabolites_rd","methionine sulfoxide",0.09
+"plasma","metabolites_rd","palmitic acid",0.09
+"plasma","metabolites_rd","2,3-dihydroxypyridine",0.09
+"plasma","metabolites_rd","conduritol-beta-epoxide",0.07
+"plasma","metabolites_rd","cysteine-glycine",0.07
+"plasma","metabolites_rd","fucose 1",0.07
+"plasma","metabolites_rd","myo-inositol",0.07
+"plasma","metabolites_rd","parabanic acid NIST",0.07
+"plasma","metabolites_rd","phenylethylamine",0.07
+"plasma","metabolites_rd","phosphate",0.07
+"plasma","metabolites_rd","succinic acid",0.07
+"plasma","metabolites_rd","1-monopalmitin",0.05
+"plasma","metabolites_rd","beta-sitosterol",0.05
+"plasma","metabolites_rd","capric acid",0.05
+"plasma","metabolites_rd","glyceric acid",0.05
+"plasma","metabolites_rd","isoheptadecanoic acid NIST",0.05
+"plasma","metabolites_rd","lactic acid",0.05
+"plasma","metabolites_rd","quinic acid",0.05
+"plasma","metabolites_rd","tryptophan",0.05
+"plasma","metabolites_rd","uric acid",0.05
+"plasma","metabolites_rd","benzoic acid",0.04
+"plasma","metabolites_rd","fructose",0.04
+"plasma","metabolites_rd","mannitol",0.04
+"plasma","metabolites_rd","urea",0.04
+"plasma","metabolites_rd","1,5-anhydroglucitol",0.04
+"plasma","metabolites_rd","1-monoolein",0.03
+"plasma","metabolites_rd","alloxanoic acid NIST",0.03
+"plasma","metabolites_rd","asparagine",0.03
+"plasma","metabolites_rd","beta-alanine",0.03
+"plasma","metabolites_rd","gluconic acid",0.03
+"plasma","metabolites_rd","hexuronic acid",0.03
+"plasma","metabolites_rd","indole-3-lactate",0.03
+"plasma","metabolites_rd","threonine",0.03
+"plasma","metabolites_rd","butane-2,3-diol NIST",0.03
+"plasma","metabolites_rd","2-deoxytetronic acid",0.02
+"plasma","metabolites_rd","arachidonic acid",0.02
+"plasma","metabolites_rd","citric acid",0.02
+"plasma","metabolites_rd","ethanolamine",0.02
+"plasma","metabolites_rd","glycerol",0.02
+"plasma","metabolites_rd","glycerol-alpha-phosphate",0.02
+"plasma","metabolites_rd","hexitol",0.02
+"plasma","metabolites_rd","lactulose",0.02
+"plasma","metabolites_rd","lysine",0.02
+"plasma","metabolites_rd","oleic acid",0.02
+"plasma","metabolites_rd","ornithine 4tms",0.02
+"plasma","metabolites_rd","piperidone",0.02
+"plasma","metabolites_rd","uridine",0.02
+"plasma","metabolites_rd","2,4-diaminobutyric acid minor1",0.01
+"plasma","metabolites_rd","aconitic acid",0.01
+"plasma","metabolites_rd","citrulline",0.01
+"plasma","metabolites_rd","creatinine",0.01
+"plasma","metabolites_rd","erythritol",0.01
+"plasma","metabolites_rd","hydroxycarbamate NIST",0.01
+"plasma","metabolites_rd","methionine",0.01
+"plasma","metabolites_rd","2,3-dihydroxybutanoic acid NIST",0.01
+"plasma","metabolites_rd","adenosine-5-monophosphate",0
+"plasma","metabolites_rd","cystine",0
+"plasma","metabolites_rd","glutamine",0
+"plasma","metabolites_rd","histidine",0
+"plasma","metabolites_rd","nicotinic acid",0
+"plasma","metabolites_rd","pyrophosphate",0
+"plasma","metabolites_rd","threitol",0
+"csf","metabolites","dehydroabietic acid",1
+"csf","metabolites","glycerol-alpha-phosphate",1
+"csf","metabolites","xylulose NIST",1
+"csf","metabolites","alpha-ketoglutarate",0.99
+"csf","metabolites","shikimic acid",0.99
+"csf","metabolites","citramalic acid",0.95
+"csf","metabolites","uracil",0.94
+"csf","metabolites","3,6-anhydro-D-galactose",0.92
+"csf","metabolites","squalene",0.9
+"csf","metabolites","hydroxylamine",0.87
+"csf","metabolites","sucrose",0.77
+"csf","metabolites","proline",0.76
+"csf","metabolites","ribitol",0.74
+"csf","metabolites","glutamine",0.72
+"csf","metabolites","glutaric acid",0.72
+"csf","metabolites","p-cresol",0.68
+"csf","metabolites","piperidone",0.67
+"csf","metabolites","gluconic acid",0.64
+"csf","metabolites","glucose-1-phosphate",0.63
+"csf","metabolites","2-ketoisocaproic acid",0.61
+"csf","metabolites","fucose 1",0.59
+"csf","metabolites","saccharic acid",0.59
+"csf","metabolites","3,6-anhydro-D-glucose",0.59
+"csf","metabolites","citric acid",0.56
+"csf","metabolites","1-hexadecanol",0.54
+"csf","metabolites","xylitol",0.52
+"csf","metabolites","3-hydroxy-3-methylglutaric acid",0.51
+"csf","metabolites","tocopherol alpha-",0.51
+"csf","metabolites","cystine",0.5
+"csf","metabolites","hexitol",0.5
+"csf","metabolites","nicotinamide",0.5
+"csf","metabolites","adipic acid",0.49
+"csf","metabolites","mannose",0.49
+"csf","metabolites","octadecanol",0.49
+"csf","metabolites","2-deoxyerythritol",0.48
+"csf","metabolites","azelaic acid",0.48
+"csf","metabolites","acetoacetate",0.47
+"csf","metabolites","mannitol",0.47
+"csf","metabolites","tocopherol gamma-",0.46
+"csf","metabolites","5-aminovaleric acid",0.45
+"csf","metabolites","isocitric acid",0.45
+"csf","metabolites","lysine",0.45
+"csf","metabolites","1-deoxyerythritol",0.43
+"csf","metabolites","thymine",0.43
+"csf","metabolites","lactulose",0.37
+"csf","metabolites","N-acetylmannosamine",0.37
+"csf","metabolites","galactose",0.35
+"csf","metabolites","glycolic acid",0.35
+"csf","metabolites","1,5-anhydroglucitol",0.35
+"csf","metabolites","behenic acid",0.34
+"csf","metabolites","citrulline",0.34
+"csf","metabolites","n-acetyl-d-hexosamine",0.34
+"csf","metabolites","phenylalanine",0.34
+"csf","metabolites","pseudo uridine",0.33
+"csf","metabolites","2,3-dihydroxybutanoic acid NIST",0.33
+"csf","metabolites","1-monostearin",0.32
+"csf","metabolites","aconitic acid",0.32
+"csf","metabolites","aminomalonate",0.32
+"csf","metabolites","2-hydroxyglutaric acid",0.31
+"csf","metabolites","glucose",0.31
+"csf","metabolites","urea",0.31
+"csf","metabolites","2-ketoglucose dimethylacetal NIST",0.3
+"csf","metabolites","3-hydroxybutyric acid",0.29
+"csf","metabolites","uridine",0.29
+"csf","metabolites","glutamic acid",0.28
+"csf","metabolites","beta-alanine",0.27
+"csf","metabolites","inositol-4-monophosphate",0.27
+"csf","metabolites","oleic acid",0.27
+"csf","metabolites","quinic acid",0.27
+"csf","metabolites","fumaric acid",0.26
+"csf","metabolites","leucine",0.26
+"csf","metabolites","putrescine",0.26
+"csf","metabolites","trans-4-hydroxyproline",0.25
+"csf","metabolites","caprylic acid",0.24
+"csf","metabolites","erythronic acid lactone",0.24
+"csf","metabolites","glyceric acid",0.24
+"csf","metabolites","isothreonic acid 1",0.22
+"csf","metabolites","malonic acid",0.22
+"csf","metabolites","xanthine",0.22
+"csf","metabolites","maltose 1",0.21
+"csf","metabolites","xylose",0.21
+"csf","metabolites","alanine",0.2
+"csf","metabolites","myo-inositol",0.2
+"csf","metabolites","N-acetyl-D-galactosamine",0.2
+"csf","metabolites","phthalic acid",0.2
+"csf","metabolites","threonic acid",0.2
+"csf","metabolites","uric acid",0.2
+"csf","metabolites","asparagine",0.18
+"csf","metabolites","lauric acid",0.18
+"csf","metabolites","methionine",0.18
+"csf","metabolites","parabanic acid NIST",0.18
+"csf","metabolites","pinitol",0.18
+"csf","metabolites","succinic acid",0.17
+"csf","metabolites","1-monopalmitin",0.16
+"csf","metabolites","glycine",0.16
+"csf","metabolites","oxalic acid",0.16
+"csf","metabolites","phosphoethanolamine",0.16
+"csf","metabolites","glycerol-3-galactoside",0.15
+"csf","metabolites","lactic acid",0.15
+"csf","metabolites","n-acetylglutamate",0.15
+"csf","metabolites","dodecanol",0.14
+"csf","metabolites","methionine sulfoxide",0.14
+"csf","metabolites","erythronic acid",0.13
+"csf","metabolites","itaconic acid",0.13
+"csf","metabolites","pelargonic acid",0.13
+"csf","metabolites","2-deoxytetronic acid",0.12
+"csf","metabolites","butyrolactam NIST",0.12
+"csf","metabolites","glucoheptulose",0.12
+"csf","metabolites","nonadecanoic acid",0.12
+"csf","metabolites","phosphate",0.12
+"csf","metabolites","s(-)-willardiine",0.12
+"csf","metabolites","2-hydroxyvaleric acid",0.11
+"csf","metabolites","galactonic acid",0.11
+"csf","metabolites","glycerol",0.11
+"csf","metabolites","threose",0.11
+"csf","metabolites","conduritol-beta-epoxide",0.1
+"csf","metabolites","serine",0.1
+"csf","metabolites","arachidic acid",0.09
+"csf","metabolites","inosine",0.09
+"csf","metabolites","threitol",0.09
+"csf","metabolites","aspartic acid",0.08
+"csf","metabolites","cholesterol",0.08
+"csf","metabolites","creatinine",0.08
+"csf","metabolites","linoleic acid",0.08
+"csf","metabolites","lyxose",0.08
+"csf","metabolites","malic acid",0.08
+"csf","metabolites","ornithine",0.08
+"csf","metabolites","stearic acid",0.08
+"csf","metabolites","threonine",0.08
+"csf","metabolites","capric acid",0.07
+"csf","metabolites","deoxypentitol",0.07
+"csf","metabolites","isoleucine",0.07
+"csf","metabolites","lactamide",0.07
+"csf","metabolites","N-methylalanine",0.07
+"csf","metabolites","tryptophan",0.07
+"csf","metabolites","tyrosine",0.07
+"csf","metabolites","valine",0.07
+"csf","metabolites","2-hydroxybutanoic acid",0.06
+"csf","metabolites","hexuronic acid",0.06
+"csf","metabolites","palmitic acid",0.06
+"csf","metabolites","ribonic acid",0.06
+"csf","metabolites","2,3-dihydroxypyridine",0.06
+"csf","metabolites","ascorbic acid",0.05
+"csf","metabolites","benzoic acid",0.05
+"csf","metabolites","cerotinic acid",0.05
+"csf","metabolites","fructose",0.05
+"csf","metabolites","heptadecanoic acid",0.03
+"csf","metabolites","sorbitol",0.03
+"csf","metabolites","acetophenone NIST",0.02
+"csf","metabolites","epsilon-caprolactam",0.02
+"csf","metabolites","erythritol",0.02
+"csf","metabolites","ethanolamine",0.02
+"csf","metabolites","hypoxanthine",0.02
+"csf","metabolites","lyxitol",0.02
+"csf","metabolites","1-monoolein",0.01
+"csf","metabolites","ribose",0.01
+"csf","metabolites","N-acetylornithine",0
+"csf","metabolites","oxoproline",0
+"csf","metabolites_rd","dehydroabietic acid",1
+"csf","metabolites_rd","glycerol-alpha-phosphate",1
+"csf","metabolites_rd","xylulose NIST",1
+"csf","metabolites_rd","3,6-anhydro-D-galactose",1
+"csf","metabolites_rd","alpha-ketoglutarate",0.99
+"csf","metabolites_rd","shikimic acid",0.98
+"csf","metabolites_rd","squalene",0.96
+"csf","metabolites_rd","citramalic acid",0.92
+"csf","metabolites_rd","hydroxylamine",0.84
+"csf","metabolites_rd","uracil",0.81
+"csf","metabolites_rd","glutaric acid",0.74
+"csf","metabolites_rd","proline",0.73
+"csf","metabolites_rd","ribitol",0.72
+"csf","metabolites_rd","glutamine",0.7
+"csf","metabolites_rd","sucrose",0.69
+"csf","metabolites_rd","p-cresol",0.68
+"csf","metabolites_rd","fucose 1",0.65
+"csf","metabolites_rd","gluconic acid",0.64
+"csf","metabolites_rd","citric acid",0.62
+"csf","metabolites_rd","3,6-anhydro-D-glucose",0.61
+"csf","metabolites_rd","2-ketoisocaproic acid",0.59
+"csf","metabolites_rd","glucose-1-phosphate",0.54
+"csf","metabolites_rd","lysine",0.54
+"csf","metabolites_rd","acetoacetate",0.53
+"csf","metabolites_rd","saccharic acid",0.53
+"csf","metabolites_rd","xylitol",0.51
+"csf","metabolites_rd","hexitol",0.48
+"csf","metabolites_rd","piperidone",0.48
+"csf","metabolites_rd","thymine",0.47
+"csf","metabolites_rd","tocopherol gamma-",0.46
+"csf","metabolites_rd","5-aminovaleric acid",0.45
+"csf","metabolites_rd","glycolic acid",0.43
+"csf","metabolites_rd","tocopherol alpha-",0.42
+"csf","metabolites_rd","adipic acid",0.41
+"csf","metabolites_rd","azelaic acid",0.4
+"csf","metabolites_rd","n-acetyl-d-hexosamine",0.4
+"csf","metabolites_rd","nicotinamide",0.39
+"csf","metabolites_rd","1-deoxyerythritol",0.38
+"csf","metabolites_rd","3-hydroxy-3-methylglutaric acid",0.38
+"csf","metabolites_rd","isocitric acid",0.37
+"csf","metabolites_rd","mannitol",0.37
+"csf","metabolites_rd","2-deoxyerythritol",0.36
+"csf","metabolites_rd","mannose",0.35
+"csf","metabolites_rd","octadecanol",0.34
+"csf","metabolites_rd","aminomalonate",0.32
+"csf","metabolites_rd","pseudo uridine",0.3
+"csf","metabolites_rd","citrulline",0.29
+"csf","metabolites_rd","1,5-anhydroglucitol",0.29
+"csf","metabolites_rd","2-hydroxyglutaric acid",0.28
+"csf","metabolites_rd","threonic acid",0.28
+"csf","metabolites_rd","glycine",0.26
+"csf","metabolites_rd","2,3-dihydroxybutanoic acid NIST",0.26
+"csf","metabolites_rd","aconitic acid",0.24
+"csf","metabolites_rd","beta-alanine",0.24
+"csf","metabolites_rd","galactose",0.23
+"csf","metabolites_rd","lactulose",0.23
+"csf","metabolites_rd","urea",0.23
+"csf","metabolites_rd","1-hexadecanol",0.22
+"csf","metabolites_rd","alanine",0.22
+"csf","metabolites_rd","glucose",0.22
+"csf","metabolites_rd","phenylalanine",0.22
+"csf","metabolites_rd","putrescine",0.22
+"csf","metabolites_rd","3-hydroxybutyric acid",0.21
+"csf","metabolites_rd","malonic acid",0.21
+"csf","metabolites_rd","succinic acid",0.21
+"csf","metabolites_rd","1-monostearin",0.2
+"csf","metabolites_rd","2-ketoglucose dimethylacetal NIST",0.2
+"csf","metabolites_rd","glyceric acid",0.2
+"csf","metabolites_rd","trans-4-hydroxyproline",0.2
+"csf","metabolites_rd","leucine",0.19
+"csf","metabolites_rd","quinic acid",0.19
+"csf","metabolites_rd","behenic acid",0.18
+"csf","metabolites_rd","fumaric acid",0.18
+"csf","metabolites_rd","inositol-4-monophosphate",0.17
+"csf","metabolites_rd","cystine",0.16
+"csf","metabolites_rd","hexuronic acid",0.16
+"csf","metabolites_rd","oleic acid",0.16
+"csf","metabolites_rd","caprylic acid",0.15
+"csf","metabolites_rd","erythronic acid lactone",0.15
+"csf","metabolites_rd","glutamic acid",0.15
+"csf","metabolites_rd","uridine",0.15
+"csf","metabolites_rd","glycerol-3-galactoside",0.14
+"csf","metabolites_rd","phosphoethanolamine",0.14
+"csf","metabolites_rd","uric acid",0.14
+"csf","metabolites_rd","xanthine",0.14
+"csf","metabolites_rd","aspartic acid",0.13
+"csf","metabolites_rd","glucoheptulose",0.13
+"csf","metabolites_rd","lauric acid",0.13
+"csf","metabolites_rd","parabanic acid NIST",0.12
+"csf","metabolites_rd","phosphate",0.12
+"csf","metabolites_rd","s(-)-willardiine",0.12
+"csf","metabolites_rd","2-deoxytetronic acid",0.11
+"csf","metabolites_rd","asparagine",0.11
+"csf","metabolites_rd","N-acetylmannosamine",0.11
+"csf","metabolites_rd","threose",0.11
+"csf","metabolites_rd","1-monopalmitin",0.1
+"csf","metabolites_rd","galactonic acid",0.1
+"csf","metabolites_rd","glycerol",0.1
+"csf","metabolites_rd","lactamide",0.1
+"csf","metabolites_rd","lactic acid",0.1
+"csf","metabolites_rd","pinitol",0.1
+"csf","metabolites_rd","xylose",0.1
+"csf","metabolites_rd","itaconic acid",0.09
+"csf","metabolites_rd","maltose 1",0.09
+"csf","metabolites_rd","methionine",0.09
+"csf","metabolites_rd","N-acetyl-D-galactosamine",0.09
+"csf","metabolites_rd","N-methylalanine",0.09
+"csf","metabolites_rd","pelargonic acid",0.09
+"csf","metabolites_rd","phthalic acid",0.09
+"csf","metabolites_rd","2-hydroxybutanoic acid",0.08
+"csf","metabolites_rd","creatinine",0.08
+"csf","metabolites_rd","nonadecanoic acid",0.08
+"csf","metabolites_rd","oxalic acid",0.08
+"csf","metabolites_rd","cerotinic acid",0.07
+"csf","metabolites_rd","n-acetylglutamate",0.07
+"csf","metabolites_rd","arachidic acid",0.06
+"csf","metabolites_rd","conduritol-beta-epoxide",0.06
+"csf","metabolites_rd","erythronic acid",0.06
+"csf","metabolites_rd","isothreonic acid 1",0.06
+"csf","metabolites_rd","myo-inositol",0.06
+"csf","metabolites_rd","ornithine",0.06
+"csf","metabolites_rd","stearic acid",0.06
+"csf","metabolites_rd","threitol",0.06
+"csf","metabolites_rd","deoxypentitol",0.05
+"csf","metabolites_rd","dodecanol",0.05
+"csf","metabolites_rd","fructose",0.05
+"csf","metabolites_rd","serine",0.05
+"csf","metabolites_rd","2-hydroxyvaleric acid",0.04
+"csf","metabolites_rd","butyrolactam NIST",0.04
+"csf","metabolites_rd","capric acid",0.04
+"csf","metabolites_rd","cholesterol",0.04
+"csf","metabolites_rd","inosine",0.04
+"csf","metabolites_rd","isoleucine",0.04
+"csf","metabolites_rd","linoleic acid",0.04
+"csf","metabolites_rd","lyxose",0.04
+"csf","metabolites_rd","methionine sulfoxide",0.04
+"csf","metabolites_rd","palmitic acid",0.04
+"csf","metabolites_rd","ribonic acid",0.04
+"csf","metabolites_rd","tyrosine",0.04
+"csf","metabolites_rd","valine",0.04
+"csf","metabolites_rd","acetophenone NIST",0.03
+"csf","metabolites_rd","ascorbic acid",0.03
+"csf","metabolites_rd","erythritol",0.03
+"csf","metabolites_rd","hypoxanthine",0.03
+"csf","metabolites_rd","lyxitol",0.03
+"csf","metabolites_rd","2,3-dihydroxypyridine",0.03
+"csf","metabolites_rd","benzoic acid",0.02
+"csf","metabolites_rd","malic acid",0.02
+"csf","metabolites_rd","N-acetylornithine",0.02
+"csf","metabolites_rd","sorbitol",0.02
+"csf","metabolites_rd","threonine",0.02
+"csf","metabolites_rd","tryptophan",0.02
+"csf","metabolites_rd","1-monoolein",0.01
+"csf","metabolites_rd","epsilon-caprolactam",0.01
+"csf","metabolites_rd","ethanolamine",0.01
+"csf","metabolites_rd","ribose",0.01
+"csf","metabolites_rd","heptadecanoic acid",0
+"csf","metabolites_rd","oxoproline",0

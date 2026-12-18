@@ -5,6 +5,7 @@ Seed: 42 (set in every script)
 Packages called with library()/require() in scripts/*.R:
   limma 3.62.2
   pls 2.8.5
+  pROC 1.19.0.1
 
 Full session:
 R version 4.5.2 (2025-10-31)

@@ -1,0 +1,67 @@
+
+======================================================================
+PLASMA
+======================================================================
+Samples: 97 ( 48 controls / 49 cases ) | metabolites: 143 
+run_date_only   AUC 0.570 (95% range 0.546-0.597)
+Chosen alpha (outer folds): 0.1:69  0.5:16  0.9:15
+metabolites     AUC 0.751 (95% range 0.699-0.792) | permutation null median 0.486, p = 0.0099
+Chosen alpha (outer folds): 0.1:59  0.5:20  0.9:21
+metabolites_rd  AUC 0.694 (95% range 0.632-0.740) | permutation null median 0.482, p = 0.0099
+
+Most often selected metabolites (run-date-adjusted model, fraction of 100 outer fits):
+             metabolite selection_frequency
+           nicotinamide                0.99
+  2-ketoisocaproic acid                0.97
+             oxoproline                0.94
+          glutaric acid                0.90
+               squalene                0.89
+          threonic acid                0.82
+   N-acetylglycine NIST                0.66
+      tocopherol alpha-                0.66
+                taurine                0.65
+ trans-4-hydroxyproline                0.65
+                alanine                0.64
+           stearic acid                0.64
+ 3-aminoisobutyric acid                0.63
+                leucine                0.63
+          glutamic acid                0.62
+
+======================================================================
+CSF
+======================================================================
+Samples: 94 ( 47 controls / 47 cases ) | metabolites: 158 
+run_date_only   AUC 0.510 (95% range 0.454-0.543)
+Chosen alpha (outer folds): 0.1:32  0.5:30  0.9:38
+metabolites     AUC 0.871 (95% range 0.827-0.896) | permutation null median 0.493, p = 0.0099
+Chosen alpha (outer folds): 0.1:26  0.5:36  0.9:38
+metabolites_rd  AUC 0.863 (95% range 0.820-0.896) | permutation null median 0.491, p = 0.0099
+
+Most often selected metabolites (run-date-adjusted model, fraction of 100 outer fits):
+               metabolite selection_frequency
+      dehydroabietic acid                1.00
+ glycerol-alpha-phosphate                1.00
+            xylulose NIST                1.00
+  3,6-anhydro-D-galactose                1.00
+      alpha-ketoglutarate                0.99
+            shikimic acid                0.98
+                 squalene                0.96
+          citramalic acid                0.92
+            hydroxylamine                0.84
+                   uracil                0.81
+            glutaric acid                0.74
+                  proline                0.73
+                  ribitol                0.72
+                glutamine                0.70
+                  sucrose                0.69
+
+=== Summary ===
+ tissue          model AUC_mean AUC_2.5pct AUC_97.5pct perm_null_median perm_p
+ plasma  run_date_only    0.570      0.546       0.597               NA     NA
+ plasma    metabolites    0.751      0.699       0.792            0.486 0.0099
+ plasma metabolites_rd    0.694      0.632       0.740            0.482 0.0099
+    csf  run_date_only    0.510      0.454       0.543               NA     NA
+    csf    metabolites    0.871      0.827       0.896            0.493 0.0099
+    csf metabolites_rd    0.863      0.820       0.896            0.491 0.0099
+null device 
+          1 

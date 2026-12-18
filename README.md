@@ -20,6 +20,7 @@ Re-analysis of two public, already-processed GC-TOF MS metabolomics datasets fro
 | 8 | `08` | CSF sensitivity analysis without likely exogenous compounds |
 | 9 | `09` | Leave-one-run-date-out limma; PLS-DA with 100 CV repeats |
 | 10 | `10` | Chemical-class enrichment (KEGG BRITE classes, Kolmogorov-Smirnov test, as in ChemRICH) |
+| 11 | `11` | Elastic-net logistic regression with nested cross-validation (AUC, permutation test, feature stability) |
 | 99 | `99_session_info.R` | Package versions |
 
 Run everything with `bash run_all.sh` from the project root (paths are found with the `here` package). Each script writes a text output to `results/tables/` and figures to `results/figures/`. Exact package versions are in `renv.lock` (restore with `renv::restore()`).
@@ -38,6 +39,15 @@ Run everything with `bash run_all.sh` from the project root (paths are found wit
 - **CSF without likely exogenous compounds** (shikimic acid, dehydroabietic acid, 3,6-anhydro sugars; removed before normalisation): all 8 endogenous FDR hits remain (xylulose, glycerol-alpha-phosphate, alpha-ketoglutarate, citric acid, mannose, gluconic acid, aminomalonate, hydroxylamine), with unchanged fold changes; PLS-DA Q2 falls from 0.37 to 0.32 (balanced accuracy 0.77 to 0.75), so the CSF separation does not depend on these compounds.
 - **Run date:** with 100 CV repeats, CSF Q2 = 0.37 (95% range 0.31-0.42) versus plasma Q2 = 0.18 (0.07-0.27). Leaving out one run date at a time, most CSF hits stay significant in 2 of 3 runs (the run without them drops 45 of 94 samples), while 3 of 6 plasma hits never survive. The plasma signal is the less stable one.
 - **Chemical classes** (as a complement to the low-power KEGG pathways): in plasma, amino acids (22 of 26 lower in the depression group), carboxylic acids and a small neurotransmitter class (3 compounds) reach FDR < 0.05; no class is significant in CSF (smallest FDR 0.17). Given the plasma run-date issue, these plasma class results are hypotheses.
+
+- **Elastic net with nested CV** (stratified 5-fold outer loop x 20 repeats; alpha and lambda tuned in an inner loop on the training folds only; 100 label permutations within run date):
+
+  | Tissue | Run date alone | Metabolites | Metabolites, run-date adjusted |
+  |---|---|---|---|
+  | Plasma | AUC 0.57 | 0.75 (0.70-0.79) | 0.69 (0.63-0.74) |
+  | CSF | AUC 0.51 | 0.87 (0.83-0.90) | 0.86 (0.82-0.90) |
+
+  All metabolite models beat the permutation null (median AUC about 0.49, p = 0.01, the smallest possible with 100 permutations). In CSF the signal does not depend on run date; in plasma part of it does. The most stable CSF predictors include the same compounds as the limma hits (xylulose, glycerol-alpha-phosphate, alpha-ketoglutarate), but also the likely exogenous compounds (dehydroabietic acid, shikimic acid, 3,6-anhydro sugars), so the CSF classifier should not be read as a purely endogenous signature.
 
 ## Limitations that matter
 
