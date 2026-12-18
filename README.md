@@ -29,6 +29,8 @@ Run everything with `bash run_all.sh` from the project root (paths are found wit
 
 ## Main findings
 
+> **Read this first.** Total metabolite signal per sample separates the two groups perfectly, in opposite directions in plasma and CSF. This points to a technical or processing difference between the groups that normalisation cannot fully remove, so every result below may be partly technical. Run date is also linked to group in plasma. The CSF results are the more robust ones (they survive run-date adjustment, exclusion of likely exogenous compounds and nested cross-validation), but they remain exploratory.
+
 - **Differential analysis (limma, FDR < 0.05):** 6 metabolites in plasma (143 tested) and 12 in CSF (158 tested). Label permutations within run date gave at most 2 (plasma) and 12 (CSF) FDR hits in 200 shuffles.
 - **PLS-DA (cross-validated, 2 components):** CSF Q2 about 0.36 to 0.38, balanced accuracy about 0.77 to 0.78, stable after run-date adjustment. Plasma Q2 0.14 to 0.18, falling to 0.03 after run-date adjustment.
 - **Plasma versus CSF:** no concordance (Spearman rho of log2 fold change -0.148, p = 0.116, 114 shared metabolites; same direction for 43%).
@@ -54,7 +56,7 @@ Run everything with `bash run_all.sh` from the project root (paths are found wit
 1. Total signal per sample separates the groups perfectly in both tissues (opposite directions), which suggests a technical or processing difference that cannot be adjusted for statistically. PQN removes the global shift but not metabolite-specific artefacts.
 2. Age, sex, BMI and medication are not in the processed data, so none can be adjusted for.
 3. Run date is associated with group in plasma (Fisher p = 0.026); the plasma results are fragile (6 hits fall to 3 without the sparse run date).
-4. Groups are labelled "Score 0" and "Score 50"; treating Group 1 as controls and Group 2 as the depression group is an assumption. Depression status is based on a questionnaire, not a clinical diagnosis.
+4. Groups are labelled "Group 1 - Score 0" and "Group 2 - Score 50". The deposited files describe 50 subjects with depression (Beck Depression Inventory) and 50 age- and gender-matched controls but do not state which label is which; Score 0 is read as the control group because a BDI score of 0 means no depressive symptoms. Depression status is based on a questionnaire, not a clinical diagnosis.
 5. Plasma and CSF were analysed as unpaired: pairing could not be established from the processed files.
 6. Pathway analysis has low power (about 100 annotated metabolites, pathways of 3 to 12 members). Several CSF hits are listed in HMDB as plant, microbial or exposome compounds (for example shikimic acid and dehydroabietic acid), so part of the CSF signal may not be endogenous.
 
