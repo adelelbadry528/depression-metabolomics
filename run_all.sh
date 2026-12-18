@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # run_all.sh: reruns the whole analysis from the raw mwTab files, in order.
 # Usage (from the project root, in WSL / Linux):  bash run_all.sh
-# Needs R (4.5.x used here) with the packages limma and pls; see packages_used.txt after a run.
-# Note: every script sets project_dir at the top (hard-coded path); edit it if you move the project.
+# Needs R (4.5.x used here) with the packages limma, pls and here; see packages_used.txt after a run.
+# Paths: scripts find the project root with here::here() (the folder that holds the .here file).
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -21,6 +21,9 @@ SCRIPTS=(
   06_plsda.R
   06b_plsda_batch_check.R
   07_pathway_enrichment.R     # downloads KEGG files on the first run only (cached in data/processed)
+  08_csf_exogenous_sensitivity.R
+  09_run_date_robustness.R
+  10_chemical_class_enrichment.R   # downloads KEGG BRITE br08001 once (cached)
   99_session_info.R
 )
 

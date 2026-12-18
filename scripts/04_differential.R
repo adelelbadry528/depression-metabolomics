@@ -4,13 +4,13 @@
 # Primary model : log2 + PQN, ~ group + run_date, eBayes(robust), BH correction.
 # Robust metabolite = FDR < 0.05 in the primary model AND same direction with
 # nominal p < 0.05 in four sensitivity analyses (rules declared before running).
-# Near-duplicate rule (post-hoc extension, declared in chat): r >= 0.999 between
+# Near-duplicate rule (post-hoc extension, see project report): r >= 0.999 between
 # two rows means the same measurement; keep the row with a KEGG ID, else higher median.
 # Base R + limma. Fixed seed.
 # ==============================================================================
 set.seed(42)
 suppressPackageStartupMessages(library(limma))
-project_dir <- "/mnt/d/Depression metabolomics project"
+project_dir <- here::here()  # project root (folder with the .Rproj / .here file)
 source(file.path(project_dir, "scripts/00_helpers_mwtab.R"))
 dir.create(file.path(project_dir, "results/tables"),  showWarnings = FALSE, recursive = TRUE)
 dir.create(file.path(project_dir, "results/figures"), showWarnings = FALSE, recursive = TRUE)

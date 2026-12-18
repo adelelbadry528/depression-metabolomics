@@ -1,0 +1,3 @@
+"dataset","n_metabolites","Q2_mean","Q2_2.5pct","Q2_97.5pct","BalancedAcc_mean"
+"all metabolites",158,0.367,0.298,0.418,0.772
+"without exogenous",154,0.315,0.229,0.366,0.752

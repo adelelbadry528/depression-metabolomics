@@ -225,14 +225,15 @@ Pathway sizes are 3 to 12 measured members, so even a clustered set of hits cann
 
 ## 11. Reproducibility
 
-Scripts (scripts/): 00_helpers_mwtab.R, 00_peek_matrices.R, 01_inspect_data.R, 01b_inspect_checks.R, 01c_pairing_and_dups.R, 02_preprocess.R, 02b_total_signal_diagnostics.R, 03_pca.R, 03b_near_duplicates.R, 04_differential.R, 05_cross_tissue.R, 06_plsda.R, 06b_plsda_batch_check.R, 07_pathway_enrichment.R, 99_session_info.R. Inputs: data/raw (mwTab files); processed matrices in data/processed (*_log2_PQN.csv, *_scaled_auto.csv, *_metadata.csv, *_annotation.csv, KEGG cache files). Results: results/tables and results/figures. Seed 42 in all scripts; one sessionInfo file per step. The KEGG files were downloaded on 2026-12-13 and are cached, so reruns use the same version. run_all.sh (project root) reruns the scripts in order, but it has not been tested end to end. 99_session_info.R writes results/tables/sessionInfo_all.txt and packages_used.txt (packages called with library(): limma 3.62.2 and pls 2.8.5, R 4.5.2).
+Scripts (scripts/): 00_helpers_mwtab.R, 00_peek_matrices.R, 01_inspect_data.R, 01b_inspect_checks.R, 01c_pairing_and_dups.R, 02_preprocess.R, 02b_total_signal_diagnostics.R, 03_pca.R, 03b_near_duplicates.R, 04_differential.R, 05_cross_tissue.R, 06_plsda.R, 06b_plsda_batch_check.R, 07_pathway_enrichment.R, 99_session_info.R. Inputs: data/raw (mwTab files); processed matrices in data/processed (*_log2_PQN.csv, *_scaled_auto.csv, *_metadata.csv, *_annotation.csv, KEGG cache files). Results: results/tables and results/figures. Seed 42 in all scripts; one sessionInfo file per step. The KEGG files were downloaded on 2026-12-13 and are cached, so reruns use the same version. run_all.sh (project root) reruns the scripts in order; it was tested end to end on a clean copy and reproduced the result tables exactly. 99_session_info.R writes results/tables/sessionInfo_all.txt and packages_used.txt (packages called with library(): limma 3.62.2 and pls 2.8.5, R 4.5.2).
 
 ## 12. Future work
 
 - Clarify how the "Score" group label relates to the Beck Depression Inventory, and whether subjects can be linked between the plasma and CSF studies (Metabolomics Workbench entries or the original investigators).
 - Check the source publications for the group definitions and for any medication or clinical data.
-- Sensitivity analysis for CSF: repeat limma and PLS-DA without the likely exogenous compounds (shikimic acid, dehydroabietic acid, 3,6-anhydro sugars), and review hydroxylamine, aminomalonate and 3,6-anhydro-D-glucose in HMDB and the literature.
-- Leave-one-run-date-out limma, and cross-validation with more repeats to narrow the Q2 range.
+- Review hydroxylamine, aminomalonate and 3,6-anhydro-D-glucose in HMDB and the literature.
+
+The CSF sensitivity analysis without exogenous compounds, the leave-one-run-date-out analysis, PLS-DA with more CV repeats and a chemical-class enrichment were added afterwards as steps 8 to 10 (scripts 08-10; summary in README.md).
 
 ## Appendix A. Data and code issues found and resolved
 

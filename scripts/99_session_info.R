@@ -3,7 +3,7 @@
 # Saves one consolidated record of R and package versions for the whole analysis.
 # Packages are detected from the library()/require() calls found in scripts/*.R.
 # ==============================================================================
-project_dir <- "/mnt/d/Depression metabolomics project"
+project_dir <- here::here()  # project root (folder with the .Rproj / .here file)
 scripts <- list.files(file.path(project_dir, "scripts"), pattern = "\\.R$", full.names = TRUE)
 txt  <- unlist(lapply(scripts, readLines, warn = FALSE))
 pkgs <- unique(sub("^.*(library|require)\\(([A-Za-z0-9.]+).*$", "\\2",

@@ -1,0 +1,43 @@
+BRITE br08001: 605 compounds in 35 classes
+
+======================================================================
+PLASMA
+======================================================================
+Metabolites with a KEGG ID: 125 | assigned to a BRITE class: 67 
+Classes tested (>= 3 metabolites): 6 | FDR < 0.05: 3 
+
+                                         class size n_up n_down median_logFC
+ Hormones and transmitters / Neurotransmitters    3    2      1        0.378
+                        Peptides / Amino acids   26    4     22       -0.109
+              Organic acids / Carboxylic acids   10    7      3        0.140
+                          Lipids / Fatty acids   11    9      2        0.125
+               Carbohydrates / Monosaccharides   10    8      2        0.139
+                             Peptides / Amines    3    1      2       -0.136
+ n_nominal_p05        p     FDR
+             2 0.000414 0.00248
+             6 0.003030 0.00909
+             4 0.012800 0.02570
+             2 0.048300 0.07020
+             0 0.058500 0.07020
+             0 0.440000 0.44000
+
+======================================================================
+CSF
+======================================================================
+Metabolites with a KEGG ID: 139 | assigned to a BRITE class: 71 
+Classes tested (>= 3 metabolites): 5 | FDR < 0.05: 0 
+
+                                         class size n_up n_down median_logFC
+              Organic acids / Carboxylic acids   13    6      7       -0.033
+               Carbohydrates / Monosaccharides   16    5     11       -0.081
+                          Lipids / Fatty acids    9    8      1        0.081
+                        Peptides / Amino acids   23    8     15       -0.034
+ Hormones and transmitters / Neurotransmitters    3    0      3       -0.108
+ n_nominal_p05      p   FDR
+             4 0.0349 0.174
+             4 0.0746 0.186
+             0 0.2760 0.437
+             3 0.3500 0.437
+             0 0.5830 0.583
+null device 
+          1 

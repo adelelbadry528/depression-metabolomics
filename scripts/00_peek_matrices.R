@@ -1,5 +1,5 @@
 # Peek at every table/matrix file under data/ and results/tables/ (structure only, no analysis)
-project_dir <- "/mnt/d/Depression metabolomics project"
+project_dir <- here::here()  # project root (folder with the .Rproj / .here file)
 setwd(project_dir)
 
 cat("=== Files ===\n")

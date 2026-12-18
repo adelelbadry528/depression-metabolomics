@@ -4,7 +4,7 @@
 # transform, autoscaling. Base R only. One tissue at a time (unpaired design).
 # ==============================================================================
 set.seed(42)
-project_dir <- "/mnt/d/Depression metabolomics project"
+project_dir <- here::here()  # project root (folder with the .Rproj / .here file)
 source(file.path(project_dir, "scripts/00_helpers_mwtab.R"))
 dir.create(file.path(project_dir, "data/processed"), showWarnings = FALSE, recursive = TRUE)
 dir.create(file.path(project_dir, "results/figures"), showWarnings = FALSE, recursive = TRUE)

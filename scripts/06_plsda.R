@@ -12,7 +12,7 @@
 # ==============================================================================
 set.seed(42)
 suppressPackageStartupMessages(library(pls))
-project_dir <- "/mnt/d/Depression metabolomics project"
+project_dir <- here::here()  # project root (folder with the .Rproj / .here file)
 sink(file.path(project_dir, "results/tables/step6_output.txt"), split = TRUE)
 
 # ---- Settings ----------------------------------------------------------------

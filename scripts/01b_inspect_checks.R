@@ -5,7 +5,7 @@
 # Descriptive only. No filtering, no statistics.
 # ==============================================================================
 set.seed(42)
-project_dir <- "/mnt/d/Depression metabolomics project"
+project_dir <- here::here()  # project root (folder with the .Rproj / .here file)
 source(file.path(project_dir, "scripts/00_helpers_mwtab.R"))
 out_dir <- file.path(project_dir, "results/tables")
 dir.create(out_dir, showWarnings = FALSE, recursive = TRUE)

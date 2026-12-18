@@ -12,7 +12,7 @@
 # primary metabolism; direction of change is not used.
 # ==============================================================================
 set.seed(42)
-project_dir <- "/mnt/d/Depression metabolomics project"
+project_dir <- here::here()  # project root (folder with the .Rproj / .here file)
 out <- function(rel) file.path(project_dir, rel)
 sink(out("results/tables/step7_output.txt"), split = TRUE)
 min_size <- 3; min_hits <- 3

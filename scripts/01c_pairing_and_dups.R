@@ -7,7 +7,7 @@
 # Descriptive/diagnostic only. Fixed seed for the permutation test.
 # ==============================================================================
 set.seed(42)
-project_dir <- "/mnt/d/Depression metabolomics project"
+project_dir <- here::here()  # project root (folder with the .Rproj / .here file)
 source(file.path(project_dir, "scripts/00_helpers_mwtab.R"))
 out_dir <- file.path(project_dir, "results/tables")
 sink(file.path(out_dir, "step1c_output.txt"), split = TRUE)

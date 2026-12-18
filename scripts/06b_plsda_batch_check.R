@@ -10,7 +10,7 @@
 # ==============================================================================
 set.seed(42)
 suppressPackageStartupMessages(library(pls))
-project_dir <- "/mnt/d/Depression metabolomics project"
+project_dir <- here::here()  # project root (folder with the .Rproj / .here file)
 sink(file.path(project_dir, "results/tables/step6b_output.txt"), split = TRUE)
 
 tissues <- c("plasma", "csf"); control_lab <- "G1_Score0"; case_lab <- "G2_Score50"

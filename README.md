@@ -17,9 +17,14 @@ Re-analysis of two public, already-processed GC-TOF MS metabolomics datasets fro
 | 5 | `05` | Plasma versus CSF concordance |
 | 6 | `06`, `06b` | PLS-DA with cross-validation, permutation test, run-date check |
 | 7 | `07` | KEGG pathway enrichment (ORA and rank test) |
+| 8 | `08` | CSF sensitivity analysis without likely exogenous compounds |
+| 9 | `09` | Leave-one-run-date-out limma; PLS-DA with 100 CV repeats |
+| 10 | `10` | Chemical-class enrichment (KEGG BRITE classes, Kolmogorov-Smirnov test, as in ChemRICH) |
 | 99 | `99_session_info.R` | Package versions |
 
-Run everything with `bash run_all.sh`. Each script writes a text output to `results/tables/` and figures to `results/figures/`. All scripts set `project_dir` at the top; edit it if you move the project.
+Run everything with `bash run_all.sh` from the project root (paths are found with the `here` package). Each script writes a text output to `results/tables/` and figures to `results/figures/`. Exact package versions are in `renv.lock` (restore with `renv::restore()`).
+
+`run_all.sh` was tested end to end on a clean copy (raw mwTab files only): the regenerated differential-analysis, pathway, cross-tissue and PLS-DA tables were identical to the ones in this repository.
 
 ## Main findings
 
@@ -27,6 +32,12 @@ Run everything with `bash run_all.sh`. Each script writes a text output to `resu
 - **PLS-DA (cross-validated, 2 components):** CSF Q2 about 0.36 to 0.38, balanced accuracy about 0.77 to 0.78, stable after run-date adjustment. Plasma Q2 0.14 to 0.18, falling to 0.03 after run-date adjustment.
 - **Plasma versus CSF:** no concordance (Spearman rho of log2 fold change -0.148, p = 0.116, 114 shared metabolites; same direction for 43%).
 - **Pathways:** none significant after Benjamini-Hochberg correction in either tissue (smallest BH p 0.39 in plasma, 0.86 in CSF). Nominal signals (CSF citrate cycle, plasma taurine and hypotaurine metabolism) are hypotheses only.
+
+## Follow-up analyses
+
+- **CSF without likely exogenous compounds** (shikimic acid, dehydroabietic acid, 3,6-anhydro sugars; removed before normalisation): all 8 endogenous FDR hits remain (xylulose, glycerol-alpha-phosphate, alpha-ketoglutarate, citric acid, mannose, gluconic acid, aminomalonate, hydroxylamine), with unchanged fold changes; PLS-DA Q2 falls from 0.37 to 0.32 (balanced accuracy 0.77 to 0.75), so the CSF separation does not depend on these compounds.
+- **Run date:** with 100 CV repeats, CSF Q2 = 0.37 (95% range 0.31-0.42) versus plasma Q2 = 0.18 (0.07-0.27). Leaving out one run date at a time, most CSF hits stay significant in 2 of 3 runs (the run without them drops 45 of 94 samples), while 3 of 6 plasma hits never survive. The plasma signal is the less stable one.
+- **Chemical classes** (as a complement to the low-power KEGG pathways): in plasma, amino acids (22 of 26 lower in the depression group), carboxylic acids and a small neurotransmitter class (3 compounds) reach FDR < 0.05; no class is significant in CSF (smallest FDR 0.17). Given the plasma run-date issue, these plasma class results are hypotheses.
 
 ## Limitations that matter
 

@@ -6,7 +6,7 @@
 # keep the row with a KEGG ID; if tied, keep the row with the higher median.
 # ==============================================================================
 set.seed(42)
-project_dir <- "/mnt/d/Depression metabolomics project"
+project_dir <- here::here()  # project root (folder with the .Rproj / .here file)
 sink(file.path(project_dir, "results/tables/step3b_output.txt"), split = TRUE)
 
 # Strip trailing " NIST", " minor<n>" and " <n>" suffixes (repeatedly) and normalise commas

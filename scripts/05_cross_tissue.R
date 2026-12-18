@@ -7,7 +7,7 @@
 # because many metabolites are correlated. Unpaired design: no claim about individuals.
 # ==============================================================================
 set.seed(42)
-project_dir <- "/mnt/d/Depression metabolomics project"
+project_dir <- here::here()  # project root (folder with the .Rproj / .here file)
 sink(file.path(project_dir, "results/tables/step5_output.txt"), split = TRUE)
 
 read_de <- function(t) read.csv(file.path(project_dir, sprintf("results/tables/step4_de_%s.csv", t)),

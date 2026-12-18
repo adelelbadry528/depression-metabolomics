@@ -6,7 +6,7 @@
 # ==============================================================================
 set.seed(42)  # fixed seed (not needed for inspection, kept for consistency)
 
-project_dir <- "/mnt/d/Depression metabolomics project"
+project_dir <- here::here()  # project root (folder with the .Rproj / .here file)
 raw_dir     <- file.path(project_dir, "data/raw")
 out_dir     <- file.path(project_dir, "results/tables")
 dir.create(out_dir, showWarnings = FALSE, recursive = TRUE)

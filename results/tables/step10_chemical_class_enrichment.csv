@@ -1,0 +1,12 @@
+"tissue","class","size","n_up","n_down","median_logFC","n_nominal_p05","p","metabolites","FDR"
+"plasma","Hormones and transmitters / Neurotransmitters",3,2,1,0.378,2,0.000414,"glutamic acid; aspartic acid; glycine",0.00248
+"plasma","Peptides / Amino acids",26,4,22,-0.109,6,0.00303,"oxoproline; trans-4-hydroxyproline; glutamic acid; aspartic acid; proline; leucine; alanine; valine; phenylalanine; glycine; serine; isoleucine; tyrosine; threonine; 3-aminoisobutyric acid; beta-alanine; cysteine; tryptophan; methionine; lysine; cystine; histidine; asparagine; ornithine 4tms; glutamine; citrulline",0.00909
+"plasma","Organic acids / Carboxylic acids",10,7,3,0.14,4,0.0128,"2-ketoisocaproic acid; glutaric acid; alpha-ketoglutarate; pyruvic acid; 3-hydroxybutyric acid; oxalic acid; caprylic acid; succinic acid; citric acid; aconitic acid",0.0257
+"plasma","Lipids / Fatty acids",11,9,2,0.125,2,0.0483,"stearic acid; behenic acid; palmitic acid; lauric acid; palmitoleic acid; myristic acid; caprylic acid; capric acid; oleic acid; linoleic acid; arachidonic acid",0.0702
+"plasma","Carbohydrates / Monosaccharides",10,8,2,0.139,0,0.0585,"sorbitol; mannose; myo-inositol; xylitol; glycerol; xylose; hexitol; mannitol; xylulose NIST; ribose",0.0702
+"plasma","Peptides / Amines",3,1,2,-0.136,0,0.44,"phenylethylamine; beta-alanine; ethanolamine",0.44
+"csf","Organic acids / Carboxylic acids",13,6,7,-0.033,4,0.0349,"alpha-ketoglutarate; citric acid; acetoacetate; aconitic acid; 2-ketoisocaproic acid; glutaric acid; erythronic acid lactone; adipic acid; oxalic acid; succinic acid; 3-hydroxybutyric acid; malonic acid; caprylic acid",0.174
+"csf","Carbohydrates / Monosaccharides",16,5,11,-0.081,4,0.0746,"xylulose NIST; 3,6-anhydro-D-galactose; 3,6-anhydro-D-glucose; mannose; glucoheptulose; threose; sorbitol; N-acetylmannosamine; xylitol; ribose; mannitol; hexitol; lyxose; glycerol; xylose; myo-inositol",0.186
+"csf","Lipids / Fatty acids",9,8,1,0.081,0,0.276,"stearic acid; palmitic acid; arachidic acid; behenic acid; linoleic acid; lauric acid; oleic acid; capric acid; caprylic acid",0.437
+"csf","Peptides / Amino acids",23,8,15,-0.034,3,0.35,"proline; lysine; glutamine; leucine; methionine; glycine; serine; ornithine; alanine; oxoproline; valine; aspartic acid; cystine; isoleucine; tryptophan; citrulline; tyrosine; trans-4-hydroxyproline; phenylalanine; asparagine; threonine; beta-alanine; glutamic acid",0.437
+"csf","Hormones and transmitters / Neurotransmitters",3,0,3,-0.108,0,0.583,"glycine; aspartic acid; glutamic acid",0.583
