@@ -1,0 +1,107 @@
+Raw link lines: 19837 | example: cpd:C00022 -> path:map00010 
+Raw human-pathway lines: 373 | example: hsa01100 = Metabolic pathways - Homo sapiens (human) 
+KEGG human pathways used: 298 | compounds linked: 3335 
+
+==================== PLASMA ====================
+Metabolites with a KEGG ID: 126 | unique compound IDs (C#####): 124 
+Background (measured and in >= 1 human pathway): 102 
+
+--- ORA, hits = FDR<0.05: 6 hits in background (of 102) ---
+Pathways tested: 69 | BH padj < 0.05: 0 | nominal p < 0.05: 0 
+                                     pathway size hits         p padj
+                        Steroid biosynthesis    3    1 0.1678509    1
+  Valine, leucine and isoleucine degradation    4    1 0.2182842    1
+                Cornified envelope formation    4    1 0.2182842    1
+            Vitamin digestion and absorption    4    1 0.2182842    1
+           Ascorbate and aldarate metabolism    5    1 0.2661443    1
+                          Lysine degradation    5    1 0.2661443    1
+                      Lipoic acid metabolism    5    1 0.2661443    1
+ Valine, leucine and isoleucine biosynthesis    6    1 0.3115375    1
+
+--- ORA, hits = robust (step 4): 6 hits in background (of 102) ---
+Pathways tested: 69 | BH padj < 0.05: 0 | nominal p < 0.05: 0 
+                                     pathway size hits         p padj
+                        Steroid biosynthesis    3    1 0.1678509    1
+  Valine, leucine and isoleucine degradation    4    1 0.2182842    1
+                Cornified envelope formation    4    1 0.2182842    1
+            Vitamin digestion and absorption    4    1 0.2182842    1
+           Ascorbate and aldarate metabolism    5    1 0.2661443    1
+                          Lysine degradation    5    1 0.2661443    1
+                      Lipoic acid metabolism    5    1 0.2661443    1
+ Valine, leucine and isoleucine biosynthesis    6    1 0.3115375    1
+
+--- ORA, hits = nominal p<0.05: 24 hits in background (of 102) ---
+Pathways tested: 69 | BH padj < 0.05: 0 | nominal p < 0.05: 2 
+                             pathway size hits          p     padj
+  Taurine and hypotaurine metabolism    6    4 0.02625957 0.646804
+    Vitamin digestion and absorption    4    3 0.03965055 0.646804
+     Arginine and proline metabolism    7    4 0.05127363 0.646804
+   Ascorbate and aldarate metabolism    5    3 0.08343456 0.646804
+                Histidine metabolism    5    3 0.08343456 0.646804
+ C5-Branched dibasic acid metabolism    5    3 0.08343456 0.646804
+              Lipoic acid metabolism    5    3 0.08343456 0.646804
+                  Taste transduction    5    3 0.08343456 0.646804
+
+--- Threshold-free rank test (all background metabolites) ---
+Pathways tested: 69 | BH padj < 0.05: 0 
+                                     pathway size          p      padj
+          Taurine and hypotaurine metabolism    6 0.01504683 0.3934945
+ Valine, leucine and isoleucine biosynthesis    6 0.02284795 0.3934945
+  Valine, leucine and isoleucine degradation    4 0.02728883 0.3934945
+                      Lipoic acid metabolism    5 0.02731139 0.3934945
+              Primary bile acid biosynthesis    3 0.03131908 0.3934945
+                        Steroid biosynthesis    3 0.03421691 0.3934945
+     Neuroactive ligand-receptor interaction    6 0.04073713 0.4015517
+            Vitamin digestion and absorption    4 0.06142139 0.5058714
+
+==================== CSF ====================
+Metabolites with a KEGG ID: 140 | unique compound IDs (C#####): 138 
+Background (measured and in >= 1 human pathway): 107 
+
+--- ORA, hits = FDR<0.05: 8 hits in background (of 107) ---
+Pathways tested: 59 | BH padj < 0.05: 0 | nominal p < 0.05: 3 
+                                     pathway size hits          p      padj
+    Pentose and glucuronate interconversions   10    3 0.02607545 0.8640082
+                   Citrate cycle (TCA cycle)    5    2 0.04393262 0.8640082
+                  Glucagon signaling pathway    5    2 0.04393262 0.8640082
+           Ascorbate and aldarate metabolism    6    2 0.06337335 0.9347570
+ Alanine, aspartate and glutamate metabolism    9    2 0.13521563 0.9976753
+                        Galactose metabolism   10    2 0.16250068 0.9976753
+             Fructose and mannose metabolism    3    1 0.20976900 0.9976753
+                        Histidine metabolism    3    1 0.20976900 0.9976753
+
+--- ORA, hits = robust (step 4): 8 hits in background (of 107) ---
+Pathways tested: 59 | BH padj < 0.05: 0 | nominal p < 0.05: 3 
+                                     pathway size hits          p      padj
+    Pentose and glucuronate interconversions   10    3 0.02607545 0.8640082
+                   Citrate cycle (TCA cycle)    5    2 0.04393262 0.8640082
+                  Glucagon signaling pathway    5    2 0.04393262 0.8640082
+           Ascorbate and aldarate metabolism    6    2 0.06337335 0.9347570
+ Alanine, aspartate and glutamate metabolism    9    2 0.13521563 0.9976753
+                        Galactose metabolism   10    2 0.16250068 0.9976753
+             Fructose and mannose metabolism    3    1 0.20976900 0.9976753
+                        Histidine metabolism    3    1 0.20976900 0.9976753
+
+--- ORA, hits = nominal p<0.05: 34 hits in background (of 107) ---
+Pathways tested: 59 | BH padj < 0.05: 0 | nominal p < 0.05: 0 
+                                     pathway size hits          p padj
+                        Galactose metabolism   10    6 0.05265331    1
+     Glyoxylate and dicarboxylate metabolism   12    6 0.13439556    1
+                          Lysine degradation    7    4 0.14263000    1
+    Pentose and glucuronate interconversions   10    5 0.17160068    1
+                   Citrate cycle (TCA cycle)    5    3 0.18239034    1
+ Amino sugar and nucleotide sugar metabolism    5    3 0.18239034    1
+                     Glycerolipid metabolism    5    3 0.18239034    1
+                  Glucagon signaling pathway    5    3 0.18239034    1
+
+--- Threshold-free rank test (all background metabolites) ---
+Pathways tested: 59 | BH padj < 0.05: 0 
+                                 pathway size          p      padj
+                      Lysine degradation    7 0.03067780 0.8950172
+               Citrate cycle (TCA cycle)    5 0.04142985 0.8950172
+              Glucagon signaling pathway    5 0.04550935 0.8950172
+ Glyoxylate and dicarboxylate metabolism   12 0.06866490 0.9061662
+                    Galactose metabolism   10 0.08619054 0.9061662
+               Pentose phosphate pathway    4 0.10450455 0.9061662
+                          Bile secretion    4 0.10751125 0.9061662
+           Starch and sucrose metabolism    3 0.15186088 0.9867013

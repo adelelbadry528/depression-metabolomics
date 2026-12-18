@@ -1,0 +1,63 @@
+Rows sharing a key inside one tissue (first kept): plasma 1 | CSF 1 
+Metabolites measured: plasma 142 | CSF 157 | shared: 114 (matched by KEGG: 103 | by name: 11 )
+
+Spearman rho of log2FC (plasma vs CSF): -0.148 (p = 0.116)
+Same direction: 49 of 114 (43.0%) | binomial p vs 50% = 0.16
+
+Direction agreement within subsets of shared metabolites:
+  p<0.05 in plasma     n =  24 | same direction =  11 (46%)
+  p<0.05 in CSF        n =  27 | same direction =  11 (41%)
+  p<0.05 in both       n =   8 | same direction =   3 (38%)
+
+Robust metabolites of either tissue, with their result in the other tissue:
+               metabolite logFC_plasma p_plasma logFC_csf    p_csf
+            xylulose NIST       -0.079 5.64e-01    -0.679 3.74e-08
+ glycerol-alpha-phosphate       -0.404 1.24e-01     0.895 3.34e-07
+            shikimic acid        0.377 5.65e-02    -1.589 6.32e-06
+             nicotinamide        0.859 1.91e-05    -0.212 4.60e-02
+      alpha-ketoglutarate        0.263 3.37e-02     0.377 4.60e-05
+  3,6-anhydro-D-galactose           NA       NA    -0.614 5.97e-05
+    2-ketoisocaproic acid        0.667 1.71e-04    -0.137 8.48e-02
+      dehydroabietic acid           NA       NA     0.235 2.16e-04
+              citric acid        0.019 7.93e-01     0.658 4.80e-04
+                 squalene        0.637 5.07e-04    -0.588 1.12e-02
+    3,6-anhydro-D-glucose           NA       NA    -0.534 6.58e-04
+               oxoproline       -0.370 7.11e-04    -0.111 3.57e-01
+            threonic acid       -0.569 8.41e-04     0.030 6.91e-01
+            glutaric acid       -0.446 9.15e-04    -0.172 1.84e-01
+                  mannose        0.240 1.44e-01    -0.336 1.08e-03
+            gluconic acid       -0.003 9.75e-01    -0.331 1.27e-03
+            hydroxylamine       -0.217 5.15e-02     0.392 1.66e-03
+            aminomalonate        0.107 2.90e-01    -0.363 1.85e-03
+ robust_plasma robust_csf
+         FALSE       TRUE
+         FALSE       TRUE
+         FALSE       TRUE
+          TRUE      FALSE
+         FALSE       TRUE
+         FALSE       TRUE
+          TRUE      FALSE
+         FALSE       TRUE
+         FALSE       TRUE
+          TRUE      FALSE
+         FALSE       TRUE
+          TRUE      FALSE
+          TRUE      FALSE
+          TRUE      FALSE
+         FALSE       TRUE
+         FALSE       TRUE
+         FALSE       TRUE
+         FALSE       TRUE
+
+Nominal p < 0.05 in both tissues: 8 
+             metabolite logFC_plasma p_plasma logFC_csf    p_csf same_direction
+    alpha-ketoglutarate        0.263 3.37e-02     0.377 0.000046           TRUE
+                sucrose        0.739 2.41e-02    -0.586 0.043300          FALSE
+                proline       -0.450 3.89e-02    -0.474 0.011200           TRUE
+           nicotinamide        0.859 1.91e-05    -0.212 0.046000          FALSE
+      tocopherol alpha-       -0.267 9.14e-03     0.225 0.028700          FALSE
+                ribitol        0.502 4.31e-02    -0.225 0.012000          FALSE
+               squalene        0.637 5.07e-04    -0.588 0.011200          FALSE
+ glycerol-3-galactoside       -0.463 3.05e-02    -0.151 0.036000           TRUE
+null device 
+          1 

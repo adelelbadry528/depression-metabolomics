@@ -1,0 +1,77 @@
+
+==============================================================================
+PLASMA
+==============================================================================
+Metabolite pairs with r >= 0.95: 6 | r >= 0.99: 6 
+
+Pairs with the SAME NAME STEM (any r):
+                              a                       b r
+ 2,4-diaminobutyric acid minor1 2,4-diaminobutyric acid 1
+             isothreonic acid 1        isothreonic acid 1
+                       fucose 1                  fucose 1
+                      maltose 1                 maltose 1
+
+Top 15 pairs by r regardless of name (to see what else is highly correlated):
+                              a                       b      r same_stem
+                 ornithine 4tms               ornithine 1.0000     FALSE
+                     oleic acid            elaidic acid 1.0000     FALSE
+ 2,4-diaminobutyric acid minor1 2,4-diaminobutyric acid 1.0000      TRUE
+             isothreonic acid 1        isothreonic acid 1.0000      TRUE
+                       fucose 1                  fucose 1.0000      TRUE
+                      maltose 1                 maltose 1.0000      TRUE
+                    oxalic acid     parabanic acid NIST 0.9423     FALSE
+                     oxoproline  trans-4-hydroxyproline 0.9379     FALSE
+                        glucose                 mannose 0.9135     FALSE
+                        leucine                  valine 0.8656     FALSE
+                    cholesterol                fructose 0.8565     FALSE
+                        cystine              tryptophan 0.8479     FALSE
+                  linoleic acid              oleic acid 0.8431     FALSE
+                  linoleic acid            elaidic acid 0.8431     FALSE
+                      histidine                  lysine 0.8377     FALSE
+
+PROPOSED (not applied): keep / drop
+                                                     pair r
+ 2,4-diaminobutyric acid minor1 | 2,4-diaminobutyric acid 1
+                    isothreonic acid 1 | isothreonic acid 1
+                                        fucose 1 | fucose 1
+                                      maltose 1 | maltose 1
+                           keep                    drop
+ 2,4-diaminobutyric acid minor1 2,4-diaminobutyric acid
+             isothreonic acid 1        isothreonic acid
+                       fucose 1                  fucose
+                      maltose 1                 maltose
+
+==============================================================================
+CSF
+==============================================================================
+Metabolite pairs with r >= 0.95: 6 | r >= 0.99: 4 
+
+Pairs with the SAME NAME STEM (any r):
+                  a                b r
+ isothreonic acid 1 isothreonic acid 1
+           fucose 1           fucose 1
+          maltose 1          maltose 1
+
+Top 15 pairs by r regardless of name (to see what else is highly correlated):
+                     a                       b      r same_stem
+    isothreonic acid 1        isothreonic acid 1.0000      TRUE
+              fucose 1                  fucose 1.0000      TRUE
+             maltose 1                 maltose 1.0000      TRUE
+            oleic acid            elaidic acid 1.0000     FALSE
+        arachidic acid            stearic acid 0.9589     FALSE
+ 3,6-anhydro-D-glucose 3,6-anhydro-D-galactose 0.9585     FALSE
+         palmitic acid            stearic acid 0.9499     FALSE
+    heptadecanoic acid           palmitic acid 0.9459     FALSE
+           citric acid          isocitric acid 0.9400     FALSE
+    heptadecanoic acid            stearic acid 0.9385     FALSE
+        arachidic acid      heptadecanoic acid 0.9153     FALSE
+         deoxypentitol        isothreonic acid 0.8947     FALSE
+         deoxypentitol      isothreonic acid 1 0.8947     FALSE
+        arachidic acid           palmitic acid 0.8866     FALSE
+         deoxypentitol                 lyxitol 0.8738     FALSE
+
+PROPOSED (not applied): keep / drop
+                                  pair r               keep             drop
+ isothreonic acid 1 | isothreonic acid 1 isothreonic acid 1 isothreonic acid
+                     fucose 1 | fucose 1           fucose 1           fucose
+                   maltose 1 | maltose 1          maltose 1          maltose

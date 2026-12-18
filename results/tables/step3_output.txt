@@ -1,0 +1,95 @@
+
+==============================================================================
+PLASMA
+==============================================================================
+Matrices: 97 samples x 149 metabolites (both versions)
+
+PCA with PQN (primary): variance explained and association with group / run date
+  PC var_pct group_AUC  group_p rundate_p
+ PC1    14.3     0.511 0.848000  5.33e-11
+ PC2     7.4     0.721 0.000178  4.19e-01
+ PC3     6.7     0.553 0.373000  1.67e-01
+ PC4     5.6     0.659 0.007040  1.17e-02
+ PC5     4.1     0.540 0.505000  3.19e-03
+
+PCA without normalization (comparison)
+  PC var_pct group_AUC  group_p rundate_p
+ PC1    14.5     0.547 4.25e-01  8.04e-11
+ PC2     7.7     0.808 1.72e-07  6.96e-02
+ PC3     6.6     0.509 8.82e-01  3.95e-01
+ PC4     5.8     0.653 9.49e-03  5.88e-03
+ PC5     4.6     0.516 7.87e-01  4.25e-02
+
+Hotelling T2 99% limit: 9.77 | samples flagged (NOT removed): 2 
+          sample      group run_date    T2
+ 140319ajlsa10_3 G2_Score50   140319 11.98
+ 140320ajlsa23_1 G2_Score50   140320 10.97
+
+Top PC1 loadings, PQN 
+          metabolite loading
+           histidine   0.191
+ parabanic acid NIST  -0.181
+         cholesterol  -0.177
+            fructose  -0.170
+    isothreonic acid  -0.167
+  isothreonic acid 1  -0.167
+             proline   0.167
+          creatinine   0.166
+
+Top PC1 loadings, none 
+          metabolite loading
+ parabanic acid NIST  -0.187
+           histidine   0.178
+         cholesterol  -0.175
+         oxalic acid  -0.172
+    isothreonic acid  -0.172
+  isothreonic acid 1  -0.172
+        benzoic acid  -0.172
+            fructose  -0.164
+
+==============================================================================
+CSF
+==============================================================================
+Matrices: 94 samples x 162 metabolites (both versions)
+
+PCA with PQN (primary): variance explained and association with group / run date
+  PC var_pct group_AUC  group_p rundate_p
+ PC1    19.0     0.512 8.50e-01  1.56e-06
+ PC2    10.5     0.567 2.63e-01  2.80e-01
+ PC3     5.2     0.804 3.74e-07  2.42e-01
+ PC4     4.8     0.518 7.62e-01  6.01e-01
+ PC5     4.2     0.598 1.01e-01  1.44e-06
+
+PCA without normalization (comparison)
+  PC var_pct group_AUC  group_p rundate_p
+ PC1    19.3     0.653 1.06e-02  8.18e-07
+ PC2    10.9     0.754 2.29e-05  2.84e-01
+ PC3     7.3     0.842 1.19e-08  4.87e-01
+ PC4     4.3     0.561 3.07e-01  4.92e-01
+ PC5     4.2     0.533 5.81e-01  1.56e-01
+
+Hotelling T2 99% limit: 9.79 | samples flagged (NOT removed): 1 
+          sample     group run_date   T2
+ 140317ajlsa49_1 G1_Score0   140317 9.94
+
+Top PC1 loadings, PQN 
+          metabolite loading
+   acetophenone NIST   0.156
+            p-cresol   0.153
+       hydroxylamine   0.151
+        benzoic acid   0.151
+            fructose   0.151
+        ethanolamine  -0.150
+ epsilon-caprolactam  -0.149
+       glutamic acid   0.149
+
+Top PC1 loadings, none 
+          metabolite loading
+      hexuronic acid  -0.155
+          putrescine  -0.152
+ epsilon-caprolactam  -0.149
+        ethanolamine  -0.148
+       hydroxylamine   0.147
+            p-cresol   0.146
+   N-acetylornithine  -0.141
+   acetophenone NIST   0.141

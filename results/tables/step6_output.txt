@@ -1,0 +1,90 @@
+
+==================== PLASMA ====================
+[plasma] matrix metabolites: 149 | in step4 limma table: 143 | used: 143
+Samples: 97 | controls (0): 48 | cases (1): 49 
+
+Run date x group (batch balance):
+        
+         G1_Score0 G2_Score50
+  140319        22         21
+  140320        18         27
+  140321         8          1
+
+CV performance by number of components:
+ n_comp     Q2 BalancedAcc
+      1  0.159       0.692
+      2  0.199       0.718
+      3  0.046       0.679
+      4  0.015       0.685
+      5 -0.043       0.668
+
+Main model (2 comps): Q2 = 0.181 | balanced accuracy = 0.708
+Permutation (1000 perms): median permuted Q2 = -0.366 | p = 0.000999
+
+Association of PLS-DA scores with run date (Kruskal-Wallis p) and with group (Wilcoxon p):
+  Comp 1: run_date p = 0.00655 | group p = 2.01e-12
+  Comp 2: run_date p = 0.000201 | group p = 5.84e-06
+
+Top 15 VIP (descriptive only):
+             metabolite      VIP        coef
+           nicotinamide 2.415456  0.05080276
+             oxoproline 2.254590 -0.03776104
+               squalene 2.217838  0.05226388
+          threonic acid 2.134468 -0.03438657
+  2-ketoisocaproic acid 2.037824  0.04263273
+ trans-4-hydroxyproline 2.034183 -0.03267813
+          glutaric acid 1.987781 -0.04152230
+ 3-aminoisobutyric acid 1.782555 -0.03892632
+       indole-3-acetate 1.661806  0.02679461
+   methionine sulfoxide 1.538255 -0.00736782
+          glutamic acid 1.524305  0.02659664
+           stearic acid 1.454481  0.02691480
+          aspartic acid 1.416948  0.01837155
+     heptadecanoic acid 1.414244  0.02552756
+              lactamide 1.413321 -0.03372245
+Metabolites with VIP > 1: 53 of 143 
+
+==================== CSF ====================
+[csf] matrix metabolites: 162 | in step4 limma table: 158 | used: 158
+Samples: 94 | controls (0): 47 | cases (1): 47 
+
+Run date x group (batch balance):
+        
+         G1_Score0 G2_Score50
+  140317        20         25
+  140318        23         21
+  140319         4          1
+
+CV performance by number of components:
+ n_comp    Q2 BalancedAcc
+      1 0.249       0.741
+      2 0.389       0.784
+      3 0.358       0.759
+      4 0.282       0.747
+      5 0.229       0.740
+
+Main model (2 comps): Q2 = 0.376 | balanced accuracy = 0.784
+Permutation (1000 perms): median permuted Q2 = -0.319 | p = 0.000999
+
+Association of PLS-DA scores with run date (Kruskal-Wallis p) and with group (Wilcoxon p):
+  Comp 1: run_date p = 0.00538 | group p = 1.13e-13
+  Comp 2: run_date p = 0.000135 | group p = 0.000267
+
+Top 15 VIP (descriptive only):
+               metabolite      VIP        coef
+            xylulose NIST 2.758692 -0.03892229
+ glycerol-alpha-phosphate 2.500367  0.03637433
+            shikimic acid 2.235445 -0.02906297
+      alpha-ketoglutarate 2.078058  0.03063375
+      dehydroabietic acid 2.020665  0.02780252
+  3,6-anhydro-D-galactose 1.843351 -0.02753255
+            gluconic acid 1.800695 -0.01956534
+            hydroxylamine 1.776143  0.01890614
+              citric acid 1.701131  0.02348527
+            aminomalonate 1.605346 -0.02026534
+    3,6-anhydro-D-glucose 1.594969 -0.02358154
+                  mannose 1.578568 -0.02372012
+                 p-cresol 1.561557  0.01613685
+                  ribitol 1.466441 -0.01738988
+                   uracil 1.466204  0.02153141
+Metabolites with VIP > 1: 57 of 158 

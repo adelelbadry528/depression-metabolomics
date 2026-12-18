@@ -1,0 +1,80 @@
+
+==============================================================================
+PLASMA
+==============================================================================
+
+[1] Samples in both tables: 97 | factor label identical in both: 97 
+
+[2] Samples in factor table without data: 0 
+Samples with data but not in factor table: 0 
+
+[3] Metabolite names that collide after comma->underscore: 4 
+   butane-2_3-diol NIST  |  butane-2,3-diol NIST  -> values identical: FALSE | Pearson r (log10): 1
+   2_3-dihydroxypyridine  |  2,3-dihydroxypyridine  -> values identical: FALSE | Pearson r (log10): 1
+   2_3-dihydroxybutanoic acid NIST  |  2,3-dihydroxybutanoic acid NIST  -> values identical: FALSE | Pearson r (log10): 1
+   1_5-anhydroglucitol  |  1,5-anhydroglucitol  -> values identical: FALSE | Pearson r (log10): 1
+Names in data matrix not in annotation table: 5 | after comma->underscore: 0 
+Names in annotation table not in data matrix: 1 
+Annotation table rows: 149 | data matrix rows: 153 
+
+[4] Identifier coverage in annotation table (non-missing):
+   kegg_id : 126 of 149 
+   pubchem_id : 142 of 149 
+   inchi_key : 94 of 149 
+  Names containing 'unknown': 0 | containing 'NIST': 10 | containing 'minor': 1 
+
+[6] Run-date prefix (first 6 digits of sample ID) x group:
+        
+         G1_Score0 G2_Score50
+  140319        22         21
+  140320        18         27
+  140321         8          1
+
+==============================================================================
+CSF
+==============================================================================
+
+[1] Samples in both tables: 94 | factor label identical in both: 94 
+
+[2] Samples in factor table without data: 3 
+ subject          sample                   factors      group
+  CSF_41 140318ajlsa36_4  Source:Group 1 - Score 0  G1_Score0
+  CSF_71 140317ajlsa35_1 Source:Group 2 - Score 50 G2_Score50
+  CSF_84 140317ajlsa37_1 Source:Group 2 - Score 50 G2_Score50
+Samples with data but not in factor table: 0 
+
+[3] Metabolite names that collide after comma->underscore: 5 
+   3_6-anhydro-D-glucose  |  3,6-anhydro-D-glucose  -> values identical: FALSE | Pearson r (log10): 1
+   3_6-anhydro-D-galactose  |  3,6-anhydro-D-galactose  -> values identical: FALSE | Pearson r (log10): 1
+   2_3-dihydroxypyridine  |  2,3-dihydroxypyridine  -> values identical: FALSE | Pearson r (log10): 1
+   2_3-dihydroxybutanoic acid NIST  |  2,3-dihydroxybutanoic acid NIST  -> values identical: FALSE | Pearson r (log10): 1
+   1_5-anhydroglucitol  |  1,5-anhydroglucitol  -> values identical: FALSE | Pearson r (log10): 1
+Names in data matrix not in annotation table: 5 | after comma->underscore: 0 
+Names in annotation table not in data matrix: 0 
+Annotation table rows: 162 | data matrix rows: 167 
+
+[4] Identifier coverage in annotation table (non-missing):
+   kegg_id : 140 of 162 
+   pubchem_id : 156 of 162 
+   inchi_key : 85 of 162 
+  Names containing 'unknown': 0 | containing 'NIST': 7 | containing 'minor': 0 
+
+[6] Run-date prefix (first 6 digits of sample ID) x group:
+        
+         G1_Score0 G2_Score50
+  140317        20         27
+  140318        24         21
+  140319         4          1
+
+==============================================================================
+[5] PLASMA vs CSF pairing test
+==============================================================================
+Plasma index range: 1 100 | unique: 97 
+CSF    index range: 1 100 | unique: 97 
+Shared index values: 94 
+Group label agreement (rows = plasma, columns = CSF):
+            csf
+plasma       G1_Score0 G2_Score50
+  G1_Score0         46          0
+  G2_Score50         0         48
+Agreeing pairs: 94 of 94 (about half would agree by chance if the indices were unrelated)

@@ -1,0 +1,344 @@
+
+==============================================================================
+PLASMA : ST000062_plasma_mwtab.txt
+==============================================================================
+Total lines: 533 
+
+Sections found (START markers):
+[1] "MS_METABOLITE_DATA" "METABOLITES"       
+
+Metadata lines (truncated to 250 characters):
+PR:PROJECT_TITLE                 	Biomarkers for Depression in CSF and Plasma in a Population Sample
+PR:PROJECT_TYPE                  	biomarker study
+PR:PROJECT_SUMMARY               	This West Coast Metabolomics Center pilot and feasibility project was granted
+PR:PROJECT_SUMMARY               	Roel Ophoff (UC Los Angeles) and Steve Horwath (UC Los Angeles). Major
+PR:PROJECT_SUMMARY               	disorder (MDD) is one of the most debilitating disorders in the United States
+PR:PROJECT_SUMMARY               	a 12-month prevalence of 6.7% in the adult population. The disorder affects
+PR:PROJECT_SUMMARY               	of Americans daily and is a major health concern with enormous economic cost
+PR:PROJECT_SUMMARY               	society at large. Criteria for MDD diagnosis and treatment are based on various
+PR:PROJECT_SUMMARY               	and symptoms not always fitting into strict diagnostic categories such as
+PR:PROJECT_SUMMARY               	Despite various known risk factors (such as family history, age, and gender),
+PR:PROJECT_SUMMARY               	markers supporting diagnosis or prediction of MDD are unavailable. We have
+PR:PROJECT_SUMMARY               	cerebrospinal fluid (CSF) and peripheral blood of more than 600 subjects from
+PR:PROJECT_SUMMARY               	general population. For each of the participants we also obtained biometric
+PR:PROJECT_SUMMARY               	as well as behavioral trait measures. One of the measures is the Beck
+PR:PROJECT_SUMMARY               	Inventory (BDI), a well-established questionnaire for measuring severity of
+PR:PROJECT_SUMMARY               	Based on the BDI, roughly 5% of participants suffer from severe depressive
+PR:PROJECT_SUMMARY               	while most of these subjects are not under treatment or receiving any
+PR:PROJECT_SUMMARY               	for depression In the current investigation, untargeted analysis of primary
+PR:PROJECT_SUMMARY               	was conducted on age and gender matched human cerebrospinal fluid (CSF) and
+PR:PROJECT_SUMMARY               	from subjects suffering with MDD ( n=50) and control subjects (n=50). Subjects
+PR:PROJECT_SUMMARY               	diagnosed as having MDD based on the Beck Depression Inventory. The primary
+PR:PROJECT_SUMMARY               	of this study were to 1) identify metabolites which discriminate between
+PR:PROJECT_SUMMARY               	with and without depression symptoms in the CSF and plasma and 2) how changes
+PR:PROJECT_SUMMARY               	between CSF and plasma.
+PR:INSTITUTE                     	University of California, Davis
+PR:DEPARTMENT                    	Genome and Biomedical Sciences Facility
+PR:LABORATORY                    	WCMC Metabolomics Core
+PR:LAST_NAME                     	Fiehn
+PR:FIRST_NAME                    	Oliver
+PR:ADDRESS                       	1315 Genome and Biomedical Sciences Facility,451 Health Sciences Drive, Davis,
+PR:ADDRESS                       	95616
+PR:EMAIL                         	ofiehn@ucdavis.edu
+PR:PHONE                         	(530) 754-8258
+PR:FUNDING_SOURCE                	NIH U24DK097154
+ST:STUDY_TITLE                   	Biomarkers for Depression in Human Plasma in a Population Sample
+ST:STUDY_TYPE                    	biomarker study
+ST:STUDY_SUMMARY                 	This West Coast Metabolomics Center pilot and feasibility project was granted
+ST:STUDY_SUMMARY                 	Roel Ophoff (UC Los Angeles ) and Steve Horwath (UC Los Angeles ) . Major
+ST:STUDY_SUMMARY                 	disorder (MDD) is one of the most debilitating disorders in the United States
+ST:STUDY_SUMMARY                 	a 12-month prevalence of 6.7% in the adult population. The disorder affects
+ST:STUDY_SUMMARY                 	of Americans daily and is a major health concern with enormous economic cost
+ST:STUDY_SUMMARY                 	society at large. Criteria for MDD diagnosis and treatment are based on various
+ST:STUDY_SUMMARY                 	and symptoms not always fitting into strict diagnostic categories such as
+ST:STUDY_SUMMARY                 	Despite various known risk factors (such as family history, age, and gender),
+ST:STUDY_SUMMARY                 	markers supporting diagnosis or prediction of MDD are unavailable. We have
+ST:STUDY_SUMMARY                 	cerebrospinal fluid (CSF) and peripheral blood of more than 600 subjects from
+ST:STUDY_SUMMARY                 	general population. For each of the participants we also obtained biometric
+ST:STUDY_SUMMARY                 	as well as behavioral trait measures. One of the measures is the Beck
+ST:STUDY_SUMMARY                 	Inventory (BDI), a well-established questionnaire for measuring severity of
+ST:STUDY_SUMMARY                 	Based on the BDI, roughly 5% of participants suffer from severe depressive
+ST:STUDY_SUMMARY                 	while most of these subjects are not under treatment or receiving any
+ST:STUDY_SUMMARY                 	for depression In the current investigation, untargeted analysis of primary
+ST:STUDY_SUMMARY                 	was conducted on age and gender matched human cerebrospinal fluid (CSF) and
+ST:STUDY_SUMMARY                 	from subjects suffering with MDD ( n=50) and control subjects (n=50).
+ST:STUDY_SUMMARY                 	were diagnosed as having MDD based on the Beck Depression Inventory.The primary
+ST:STUDY_SUMMARY                 	of this study were to 1) identify metabolites which discriminate between
+ST:STUDY_SUMMARY                 	with and without depression symptoms in the CSF and plasma and 2) how changes
+ST:STUDY_SUMMARY                 	between CSF and plasma. 
+ST:INSTITUTE                     	University of California, Davis
+ST:DEPARTMENT                    	Genome and Biomedical Sciences Facility
+ST:LABORATORY                    	WCMC Metabolomics Core
+ST:LAST_NAME                     	Fiehn
+ST:FIRST_NAME                    	Oliver
+ST:ADDRESS                       	1315 Genome and Biomedical Sciences Facility451 Health Sciences DriveDavis, CA
+ST:EMAIL                         	ofiehn@ucdavis.edu
+ST:PHONE                         	(530) 754-8258
+ST:NUM_GROUPS                    	3
+ST:TOTAL_SUBJECTS                	105
+ST:STUDY_COMMENTS                	2014-04-05 12:47:01.778
+SU:SUBJECT_TYPE                  	EDTA plasma
+SU:SUBJECT_SPECIES               	Homo sapiens
+SU:TAXONOMY_ID                   	9606
+SU:SPECIES_GROUP                 	Human
+CO:COLLECTION_SUMMARY            	-
+TR:TREATMENT_SUMMARY             	-
+SP:SAMPLEPREP_SUMMARY            	-
+SP:SAMPLE_SPIKING                	FAMEs
+CH:CHROMATOGRAPHY_TYPE           	GC
+CH:INSTRUMENT_NAME               	Agilent 6890N
+CH:COLUMN_NAME                   	Restek Corporation Rtx-5Sil MS
+CH:METHODS_FILENAME              	Data_Dictionary_Fiehn_laboratory_GCTOF_MS_primary_metabolism_10-15-2013_general.pdf
+CH:COLUMN_PRESSURE               	7.7 PSI (initial condition)
+CH:COLUMN_TEMPERATURE            	50 - 330C
+CH:FLOW_RATE                     	1 ml/min
+CH:INJECTION_TEMPERATURE         	50C ramped to 250C by 12C/s
+CH:SAMPLE_INJECTION              	0.5l
+CH:OVEN_TEMPERATURE              	50C for 1 min, then ramped at 20C/min to 330C, held constant for 5 min
+CH:TRANSFERLINE_TEMPERATURE      	230C
+CH:WASHING_BUFFER                	Ethyl Acetate
+CH:SAMPLE_LOOP_SIZE              	30 m length x 0.25 mm internal diameter
+CH:RANDOMIZATION_ORDER           	Excel generated
+AN:ANALYSIS_TYPE                 	MS
+AN:LABORATORY_NAME               	WCMC Metabolomics Core
+AN:ACQUISITION_PARAMETERS_FILE   	Data_Dictionary_Fiehn_laboratory_GCTOF_MS_primary_metabolism_10-15-2013_general.pdf
+AN:SOFTWARE_VERSION              	ChromaTOF
+AN:OPERATOR_NAME                 	Joyce Lopez
+AN:PROCESSING_PARAMETERS_FILE    	Data_Dictionary_Fiehn_laboratory_GCTOF_MS_primary_metabolism_10-15-2013_general.pdf
+AN:DETECTOR_TYPE                 	TOF
+AN:DATA_FORMAT                   	.peg, .txt, .cdf
+MS:MS_COMMENTS                   	-
+MS:INSTRUMENT_NAME               	Leco GC-TOF
+MS:INSTRUMENT_TYPE               	GC-TOF
+MS:MS_TYPE                       	EI
+MS:ION_MODE                      	POSITIVE
+MS:ION_SOURCE_TEMPERATURE        	250°C
+MS:IONIZATION_ENERGY             	70eV
+MS:MASS_ACCURACY                 	Nominal
+MS:SOURCE_TEMPERATURE            	250°C
+MS:SCANNING_RANGE                	80-500 Da
+
+SUBJECT_SAMPLE_FACTORS rows: 97 
+Unique subject IDs: 97 | Unique sample IDs: 97 
+
+First 6 rows of sample factors:
+   subject          sample                  factors
+ Plasma_24 140319ajlsa07_2 Source:Group 1 - Score 0
+ Plasma_15 140319ajlsa08_2 Source:Group 1 - Score 0
+ Plasma_01 140319ajlsa11_3 Source:Group 1 - Score 0
+ Plasma_44 140319ajlsa14_3 Source:Group 1 - Score 0
+ Plasma_37 140319ajlsa17_2 Source:Group 1 - Score 0
+ Plasma_22 140319ajlsa18_2 Source:Group 1 - Score 0
+
+Counts per factor string (all groups):
+
+Source:Group 2 - Score 50  Source:Group 1 - Score 0 
+                       49                        48 
+
+Data matrix (rows = metabolites, columns = samples): 153 x 97 
+Factor row, counts per value in data block:
+
+ Source:Group 1 - Score 0 Source:Group 2 - Score 50 
+                       48                        49 
+
+Missing values (NA/blank) in matrix: 0 of 14841 (0.00%) 
+Zeros: 0 
+Non-numeric entries that are not blank/NA: 0 
+Value range (min / median / max): 4.136 / 961.5 / 604700 
+
+First 15 and last 5 metabolite names:
+ [1] "1_5-anhydroglucitol"             "1-monoolein"                    
+ [3] "1-monopalmitin"                  "1-monostearin"                  
+ [5] "2_3-dihydroxybutanoic acid NIST" "2_3-dihydroxypyridine"          
+ [7] "2_4-diaminobutyric acid minor1"  "2-deoxytetronic acid"           
+ [9] "2-hydroxybutanoic acid"          "2-hydroxyglutaric acid"         
+[11] "2-hydroxyvaleric acid"           "2-ketoisocaproic acid"          
+[13] "3-aminoisobutyric acid"          "3-hydroxybutyric acid"          
+[15] "3-phosphoglycerate"             
+[1] "butane-2,3-diol NIST"            "2,4-diaminobutyric acid"        
+[3] "2,3-dihydroxypyridine"           "2,3-dihydroxybutanoic acid NIST"
+[5] "1,5-anhydroglucitol"            
+
+Samples in data matrix: 97 | in factor table: 97 | in both: 97 
+
+METABOLITES annotation table:  149 rows. Header + 3 rows:
+metabolite_name	moverz_quant	ri	ri_type	pubchem_id	inchi_key	kegg_id	other_id	other_id_type
+1,5-anhydroglucitol	217	633969	Fiehn	64960	MPCAJMNYNOGXPB-SLPGGIOYSA-N	C07326	17	BinBase
+1-monoolein	129	952623	Fiehn	5283468		0	7508	BinBase
+1-monopalmitin	129	901749	Fiehn	14900	QHZLMUACJMDIAE-UHFFFAOYSA-N	C01885	2070	BinBase
+
+==============================================================================
+CSF : ST000063_csf_mwtab.txt
+==============================================================================
+Total lines: 561 
+
+Sections found (START markers):
+[1] "MS_METABOLITE_DATA" "METABOLITES"       
+
+Metadata lines (truncated to 250 characters):
+PR:PROJECT_TITLE                 	Biomarkers for Depression in CSF and Plasma in a Population Sample
+PR:PROJECT_TYPE                  	biomarker study
+PR:PROJECT_SUMMARY               	This West Coast Metabolomics Center pilot and feasibility project was granted
+PR:PROJECT_SUMMARY               	Roel Ophoff (UC Los Angeles) and Steve Horwath (UC Los Angeles). Major
+PR:PROJECT_SUMMARY               	disorder (MDD) is one of the most debilitating disorders in the United States
+PR:PROJECT_SUMMARY               	a 12-month prevalence of 6.7% in the adult population. The disorder affects
+PR:PROJECT_SUMMARY               	of Americans daily and is a major health concern with enormous economic cost
+PR:PROJECT_SUMMARY               	society at large. Criteria for MDD diagnosis and treatment are based on various
+PR:PROJECT_SUMMARY               	and symptoms not always fitting into strict diagnostic categories such as
+PR:PROJECT_SUMMARY               	Despite various known risk factors (such as family history, age, and gender),
+PR:PROJECT_SUMMARY               	markers supporting diagnosis or prediction of MDD are unavailable. We have
+PR:PROJECT_SUMMARY               	cerebrospinal fluid (CSF) and peripheral blood of more than 600 subjects from
+PR:PROJECT_SUMMARY               	general population. For each of the participants we also obtained biometric
+PR:PROJECT_SUMMARY               	as well as behavioral trait measures. One of the measures is the Beck
+PR:PROJECT_SUMMARY               	Inventory (BDI), a well-established questionnaire for measuring severity of
+PR:PROJECT_SUMMARY               	Based on the BDI, roughly 5% of participants suffer from severe depressive
+PR:PROJECT_SUMMARY               	while most of these subjects are not under treatment or receiving any
+PR:PROJECT_SUMMARY               	for depression In the current investigation, untargeted analysis of primary
+PR:PROJECT_SUMMARY               	was conducted on age and gender matched human cerebrospinal fluid (CSF) and
+PR:PROJECT_SUMMARY               	from subjects suffering with MDD ( n=50) and control subjects (n=50). Subjects
+PR:PROJECT_SUMMARY               	diagnosed as having MDD based on the Beck Depression Inventory. The primary
+PR:PROJECT_SUMMARY               	of this study were to 1) identify metabolites which discriminate between
+PR:PROJECT_SUMMARY               	with and without depression symptoms in the CSF and plasma and 2) how changes
+PR:PROJECT_SUMMARY               	between CSF and plasma.
+PR:INSTITUTE                     	University of California, Davis
+PR:DEPARTMENT                    	Genome and Biomedical Sciences Facility
+PR:LABORATORY                    	WCMC Metabolomics Core
+PR:LAST_NAME                     	Fiehn
+PR:FIRST_NAME                    	Oliver
+PR:ADDRESS                       	1315 Genome and Biomedical Sciences Facility,451 Health Sciences Drive, Davis,
+PR:ADDRESS                       	95616
+PR:EMAIL                         	ofiehn@ucdavis.edu
+PR:PHONE                         	(530) 754-8258
+PR:FUNDING_SOURCE                	NIH U24DK097154
+ST:STUDY_TITLE                   	Biomarkers for Depression in Human Cerebrospinal Fluid in a Population Sample
+ST:STUDY_TYPE                    	biomarker study
+ST:STUDY_SUMMARY                 	This West Coast Metabolomics Center pilot and feasibility project was granted
+ST:STUDY_SUMMARY                 	Roel Ophoff (UC Los Angeles ) and Steve Horwath (UC Los Angeles ) . Major
+ST:STUDY_SUMMARY                 	disorder (MDD) is one of the most debilitating disorders in the United States
+ST:STUDY_SUMMARY                 	a 12-month prevalence of 6.7% in the adult population. The disorder affects
+ST:STUDY_SUMMARY                 	of Americans daily and is a major health concern with enormous economic cost
+ST:STUDY_SUMMARY                 	society at large. Criteria for MDD diagnosis and treatment are based on various
+ST:STUDY_SUMMARY                 	and symptoms not always fitting into strict diagnostic categories such as
+ST:STUDY_SUMMARY                 	Despite various known risk factors (such as family history, age, and gender),
+ST:STUDY_SUMMARY                 	markers supporting diagnosis or prediction of MDD are unavailable. We have
+ST:STUDY_SUMMARY                 	cerebrospinal fluid (CSF) and peripheral blood of more than 600 subjects from
+ST:STUDY_SUMMARY                 	general population. For each of the participants we also obtained biometric
+ST:STUDY_SUMMARY                 	as well as behavioral trait measures. One of the measures is the Beck
+ST:STUDY_SUMMARY                 	Inventory (BDI), a well-established questionnaire for measuring severity of
+ST:STUDY_SUMMARY                 	Based on the BDI, roughly 5% of participants suffer from severe depressive
+ST:STUDY_SUMMARY                 	while most of these subjects are not under treatment or receiving any
+ST:STUDY_SUMMARY                 	for depression In the current investigation, untargeted analysis of primary
+ST:STUDY_SUMMARY                 	was conducted on age and gender matched human cerebrospinal fluid (CSF) and
+ST:STUDY_SUMMARY                 	from subjects suffering with MDD ( n=50) and control subjects (n=50).
+ST:STUDY_SUMMARY                 	were diagnosed as having MDD based on the Beck Depression Inventory.The primary
+ST:STUDY_SUMMARY                 	of this study were to 1) identify metabolites which discriminate between
+ST:STUDY_SUMMARY                 	with and without depression symptoms in the CSF and plasma and 2) how changes
+ST:STUDY_SUMMARY                 	between CSF and plasma. 
+ST:INSTITUTE                     	University of California, Davis
+ST:DEPARTMENT                    	Genome and Biomedical Sciences Facility
+ST:LABORATORY                    	WCMC Metabolomics Core
+ST:LAST_NAME                     	Fiehn
+ST:FIRST_NAME                    	Oliver
+ST:ADDRESS                       	1315 Genome and Biomedical Sciences Facility451 Health Sciences DriveDavis, CA
+ST:EMAIL                         	ofiehn@ucdavis.edu
+ST:PHONE                         	(530) 754-8258
+ST:NUM_GROUPS                    	3
+ST:TOTAL_SUBJECTS                	105
+ST:STUDY_COMMENTS                	2014-03-03 13:37:37.766
+SU:SUBJECT_TYPE                  	CSF
+SU:SUBJECT_SPECIES               	Homo sapiens
+SU:TAXONOMY_ID                   	9606
+SU:SPECIES_GROUP                 	Human
+CO:COLLECTION_SUMMARY            	-
+TR:TREATMENT_SUMMARY             	-
+SP:SAMPLEPREP_SUMMARY            	-
+SP:SAMPLEPREP_PROTOCOL_FILENAME  	CSF_Extraction_Protocol_Primary_Metabolites.docx
+SP:SAMPLE_SPIKING                	FAMEs
+CH:CHROMATOGRAPHY_TYPE           	GC
+CH:INSTRUMENT_NAME               	Agilent 6890N
+CH:COLUMN_NAME                   	Restek Corporation Rtx-5Sil MS
+CH:METHODS_FILENAME              	Data_Dictionary_Fiehn_laboratory_GCTOF_MS_primary_metabolism_10-15-2013_general.pdf
+CH:COLUMN_PRESSURE               	7.7 PSI (initial condition)
+CH:COLUMN_TEMPERATURE            	50 - 330C
+CH:FLOW_RATE                     	1 ml/min
+CH:INJECTION_TEMPERATURE         	50C ramped to 250C by 12C/s
+CH:SAMPLE_INJECTION              	0.5l
+CH:OVEN_TEMPERATURE              	50C for 1 min, then ramped at 20C/min to 330C, held constant for 5 min
+CH:TRANSFERLINE_TEMPERATURE      	230C
+CH:WASHING_BUFFER                	Ethyl Acetate
+CH:SAMPLE_LOOP_SIZE              	30 m length x 0.25 mm internal diameter
+CH:RANDOMIZATION_ORDER           	Excel generated
+AN:ANALYSIS_TYPE                 	MS
+AN:LABORATORY_NAME               	WCMC Metabolomics Core
+AN:ACQUISITION_PARAMETERS_FILE   	Data_Dictionary_Fiehn_laboratory_GCTOF_MS_primary_metabolism_10-15-2013_general.pdf
+AN:SOFTWARE_VERSION              	ChromaTOF
+AN:OPERATOR_NAME                 	Joyce Lopez
+AN:PROCESSING_PARAMETERS_FILE    	Data_Dictionary_Fiehn_laboratory_GCTOF_MS_primary_metabolism_10-15-2013_general.pdf
+AN:DETECTOR_TYPE                 	TOF
+AN:DATA_FORMAT                   	.peg, .txt, .cdf
+MS:MS_COMMENTS                   	-
+MS:INSTRUMENT_NAME               	Leco GC-TOF
+MS:INSTRUMENT_TYPE               	GC-TOF
+MS:MS_TYPE                       	EI
+MS:ION_MODE                      	POSITIVE
+MS:ION_SOURCE_TEMPERATURE        	250°C
+MS:IONIZATION_ENERGY             	70eV
+MS:MASS_ACCURACY                 	Nominal
+MS:SOURCE_TEMPERATURE            	250°C
+MS:SCANNING_RANGE                	80-500 Da
+
+SUBJECT_SAMPLE_FACTORS rows: 97 
+Unique subject IDs: 97 | Unique sample IDs: 97 
+
+First 6 rows of sample factors:
+ subject          sample                  factors
+  CSF_48 140317ajlsa01_1 Source:Group 1 - Score 0
+  CSF_17 140317ajlsa04_1 Source:Group 1 - Score 0
+  CSF_40 140317ajlsa08_1 Source:Group 1 - Score 0
+  CSF_22 140317ajlsa09_1 Source:Group 1 - Score 0
+  CSF_37 140317ajlsa10_1 Source:Group 1 - Score 0
+  CSF_02 140317ajlsa11_1 Source:Group 1 - Score 0
+
+Counts per factor string (all groups):
+
+Source:Group 2 - Score 50  Source:Group 1 - Score 0 
+                       49                        48 
+
+Data matrix (rows = metabolites, columns = samples): 167 x 94 
+Factor row, counts per value in data block:
+
+ Source:Group 1 - Score 0 Source:Group 2 - Score 50 
+                       47                        47 
+
+Missing values (NA/blank) in matrix: 0 of 15698 (0.00%) 
+Zeros: 0 
+Non-numeric entries that are not blank/NA: 0 
+Value range (min / median / max): 1.089 / 1086 / 1923000 
+
+First 15 and last 5 metabolite names:
+ [1] "1_5-anhydroglucitol"               "1-deoxyerythritol"                
+ [3] "1-hexadecanol"                     "1-monoolein"                      
+ [5] "1-monopalmitin"                    "1-monostearin"                    
+ [7] "2_3-dihydroxybutanoic acid NIST"   "2_3-dihydroxypyridine"            
+ [9] "2-deoxyerythritol"                 "2-deoxytetronic acid"             
+[11] "2-hydroxybutanoic acid"            "2-hydroxyglutaric acid"           
+[13] "2-hydroxyvaleric acid"             "2-ketoglucose dimethylacetal NIST"
+[15] "2-ketoisocaproic acid"            
+[1] "3,6-anhydro-D-glucose"           "3,6-anhydro-D-galactose"        
+[3] "2,3-dihydroxypyridine"           "2,3-dihydroxybutanoic acid NIST"
+[5] "1,5-anhydroglucitol"            
+
+Samples in data matrix: 94 | in factor table: 97 | in both: 94 
+
+METABOLITES annotation table:  162 rows. Header + 3 rows:
+metabolite_name	moverz_quant	ri	ri_type	pubchem_id	inchi_key	kegg_id	other_id	other_id_type
+1,5-anhydroglucitol	217	633969	Fiehn	64960	MPCAJMNYNOGXPB-SLPGGIOYSA-N	C07326	17	BinBase
+1-deoxyerythritol	117	357129	Fiehn				17781	BinBase
+1-hexadecanol	299	679596	Fiehn	2682		C00823	16713	BinBase
+
+==============================================================================
+PLASMA vs CSF overlap
+==============================================================================
+Shared subject IDs: 0 
+Shared sample IDs : 0 
+Shared metabolite names: 122 

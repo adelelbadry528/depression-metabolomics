@@ -1,0 +1,178 @@
+"definition","pathway_id","pathway","size","hits","p","hit_metabolites","padj"
+"FDR<0.05","00040","Pentose and glucuronate interconversions",10,3,0.0260754488524073,"alpha-ketoglutarate; xylulose NIST; gluconic acid",0.864008224260436
+"FDR<0.05","00020","Citrate cycle (TCA cycle)",5,2,0.0439326215725645,"alpha-ketoglutarate; citric acid",0.864008224260436
+"FDR<0.05","04922","Glucagon signaling pathway",5,2,0.0439326215725645,"alpha-ketoglutarate; citric acid",0.864008224260436
+"FDR<0.05","00053","Ascorbate and aldarate metabolism",6,2,0.0633733525790773,"alpha-ketoglutarate; gluconic acid",0.934756950541391
+"FDR<0.05","00250","Alanine, aspartate and glutamate metabolism",9,2,0.135215632016029,"alpha-ketoglutarate; citric acid",0.99767525060022
+"FDR<0.05","00052","Galactose metabolism",10,2,0.162500677806934,"mannose; 3,6-anhydro-D-galactose",0.99767525060022
+"FDR<0.05","00051","Fructose and mannose metabolism",3,1,0.209769000176336,"mannose",0.99767525060022
+"FDR<0.05","00340","Histidine metabolism",3,1,0.209769000176336,"alpha-ketoglutarate",0.99767525060022
+"FDR<0.05","00430","Taurine and hypotaurine metabolism",3,1,0.209769000176336,"alpha-ketoglutarate",0.99767525060022
+"FDR<0.05","00910","Nitrogen metabolism",3,1,0.209769000176336,"hydroxylamine",0.99767525060022
+"FDR<0.05","04964","Proximal tubule bicarbonate reclamation",3,1,0.209769000176336,"alpha-ketoglutarate",0.99767525060022
+"FDR<0.05","00630","Glyoxylate and dicarboxylate metabolism",12,2,0.220272386660458,"alpha-ketoglutarate; citric acid",0.99767525060022
+"FDR<0.05","00785","Lipoic acid metabolism",4,1,0.270556000162771,"alpha-ketoglutarate",0.99767525060022
+"FDR<0.05","04727","GABAergic synapse",4,1,0.270556000162771,"alpha-ketoglutarate",0.99767525060022
+"FDR<0.05","04742","Taste transduction",4,1,0.270556000162771,"citric acid",0.99767525060022
+"FDR<0.05","04976","Bile secretion",4,1,0.270556000162771,"alpha-ketoglutarate",0.99767525060022
+"FDR<0.05","00400","Phenylalanine, tyrosine and tryptophan biosynthesis",5,1,0.327211844810323,"shikimic acid",1
+"FDR<0.05","00520","Amino sugar and nucleotide sugar metabolism",5,1,0.327211844810323,"mannose",1
+"FDR<0.05","00660","C5-Branched dibasic acid metabolism",6,1,0.379979543256572,"alpha-ketoglutarate",1
+"FDR<0.05","00310","Lysine degradation",7,1,0.429090074483775,"alpha-ketoglutarate",1
+"FDR<0.05","00650","Butanoate metabolism",7,1,0.429090074483775,"alpha-ketoglutarate",1
+"FDR<0.05","05230","Central carbon metabolism in cancer",19,2,0.432748827803586,"alpha-ketoglutarate; citric acid",1
+"FDR<0.05","00220","Arginine biosynthesis",10,1,0.556618005897789,"alpha-ketoglutarate",1
+"FDR<0.05","00470","D-Amino acid metabolism",16,1,0.739263732249828,"alpha-ketoglutarate",1
+"FDR<0.05","02010","ABC transporters",31,1,0.942150932881259,"mannose",1
+"FDR<0.05","00030","Pentose phosphate pathway",4,0,1,"",1
+"FDR<0.05","00061","Fatty acid biosynthesis",7,0,1,"",1
+"FDR<0.05","00071","Fatty acid degradation",3,0,1,"",1
+"FDR<0.05","00190","Oxidative phosphorylation",3,0,1,"",1
+"FDR<0.05","00230","Purine metabolism",9,0,1,"",1
+"FDR<0.05","00240","Pyrimidine metabolism",8,0,1,"",1
+"FDR<0.05","00260","Glycine, serine and threonine metabolism",6,0,1,"",1
+"FDR<0.05","00270","Cysteine and methionine metabolism",5,0,1,"",1
+"FDR<0.05","00280","Valine, leucine and isoleucine degradation",5,0,1,"",1
+"FDR<0.05","00290","Valine, leucine and isoleucine biosynthesis",5,0,1,"",1
+"FDR<0.05","00330","Arginine and proline metabolism",7,0,1,"",1
+"FDR<0.05","00350","Tyrosine metabolism",4,0,1,"",1
+"FDR<0.05","00360","Phenylalanine metabolism",4,0,1,"",1
+"FDR<0.05","00410","beta-Alanine metabolism",4,0,1,"",1
+"FDR<0.05","00480","Glutathione metabolism",5,0,1,"",1
+"FDR<0.05","00500","Starch and sucrose metabolism",3,0,1,"",1
+"FDR<0.05","00561","Glycerolipid metabolism",5,0,1,"",1
+"FDR<0.05","00564","Glycerophospholipid metabolism",3,0,1,"",1
+"FDR<0.05","00640","Propanoate metabolism",3,0,1,"",1
+"FDR<0.05","00670","One carbon pool by folate",3,0,1,"",1
+"FDR<0.05","00760","Nicotinate and nicotinamide metabolism",4,0,1,"",1
+"FDR<0.05","00770","Pantothenate and CoA biosynthesis",4,0,1,"",1
+"FDR<0.05","00860","Porphyrin metabolism",3,0,1,"",1
+"FDR<0.05","00920","Sulfur metabolism",3,0,1,"",1
+"FDR<0.05","00970","Aminoacyl-tRNA biosynthesis",17,0,1,"",1
+"FDR<0.05","01040","Biosynthesis of unsaturated fatty acids",6,0,1,"",1
+"FDR<0.05","04080","Neuroactive ligand-receptor interaction",5,0,1,"",1
+"FDR<0.05","04148","Efferocytosis",3,0,1,"",1
+"FDR<0.05","04382","Cornified envelope formation",3,0,1,"",1
+"FDR<0.05","04723","Retrograde endocannabinoid signaling",3,0,1,"",1
+"FDR<0.05","04900","Neuroendocrine signaling pathway of hypothalamus-pituitary axis",4,0,1,"",1
+"FDR<0.05","04974","Protein digestion and absorption",19,0,1,"",1
+"FDR<0.05","04977","Vitamin digestion and absorption",5,0,1,"",1
+"FDR<0.05","04978","Mineral absorption",14,0,1,"",1
+"robust (step 4)","00040","Pentose and glucuronate interconversions",10,3,0.0260754488524073,"alpha-ketoglutarate; xylulose NIST; gluconic acid",0.864008224260436
+"robust (step 4)","00020","Citrate cycle (TCA cycle)",5,2,0.0439326215725645,"alpha-ketoglutarate; citric acid",0.864008224260436
+"robust (step 4)","04922","Glucagon signaling pathway",5,2,0.0439326215725645,"alpha-ketoglutarate; citric acid",0.864008224260436
+"robust (step 4)","00053","Ascorbate and aldarate metabolism",6,2,0.0633733525790773,"alpha-ketoglutarate; gluconic acid",0.934756950541391
+"robust (step 4)","00250","Alanine, aspartate and glutamate metabolism",9,2,0.135215632016029,"alpha-ketoglutarate; citric acid",0.99767525060022
+"robust (step 4)","00052","Galactose metabolism",10,2,0.162500677806934,"mannose; 3,6-anhydro-D-galactose",0.99767525060022
+"robust (step 4)","00051","Fructose and mannose metabolism",3,1,0.209769000176336,"mannose",0.99767525060022
+"robust (step 4)","00340","Histidine metabolism",3,1,0.209769000176336,"alpha-ketoglutarate",0.99767525060022
+"robust (step 4)","00430","Taurine and hypotaurine metabolism",3,1,0.209769000176336,"alpha-ketoglutarate",0.99767525060022
+"robust (step 4)","00910","Nitrogen metabolism",3,1,0.209769000176336,"hydroxylamine",0.99767525060022
+"robust (step 4)","04964","Proximal tubule bicarbonate reclamation",3,1,0.209769000176336,"alpha-ketoglutarate",0.99767525060022
+"robust (step 4)","00630","Glyoxylate and dicarboxylate metabolism",12,2,0.220272386660458,"alpha-ketoglutarate; citric acid",0.99767525060022
+"robust (step 4)","00785","Lipoic acid metabolism",4,1,0.270556000162771,"alpha-ketoglutarate",0.99767525060022
+"robust (step 4)","04727","GABAergic synapse",4,1,0.270556000162771,"alpha-ketoglutarate",0.99767525060022
+"robust (step 4)","04742","Taste transduction",4,1,0.270556000162771,"citric acid",0.99767525060022
+"robust (step 4)","04976","Bile secretion",4,1,0.270556000162771,"alpha-ketoglutarate",0.99767525060022
+"robust (step 4)","00400","Phenylalanine, tyrosine and tryptophan biosynthesis",5,1,0.327211844810323,"shikimic acid",1
+"robust (step 4)","00520","Amino sugar and nucleotide sugar metabolism",5,1,0.327211844810323,"mannose",1
+"robust (step 4)","00660","C5-Branched dibasic acid metabolism",6,1,0.379979543256572,"alpha-ketoglutarate",1
+"robust (step 4)","00310","Lysine degradation",7,1,0.429090074483775,"alpha-ketoglutarate",1
+"robust (step 4)","00650","Butanoate metabolism",7,1,0.429090074483775,"alpha-ketoglutarate",1
+"robust (step 4)","05230","Central carbon metabolism in cancer",19,2,0.432748827803586,"alpha-ketoglutarate; citric acid",1
+"robust (step 4)","00220","Arginine biosynthesis",10,1,0.556618005897789,"alpha-ketoglutarate",1
+"robust (step 4)","00470","D-Amino acid metabolism",16,1,0.739263732249828,"alpha-ketoglutarate",1
+"robust (step 4)","02010","ABC transporters",31,1,0.942150932881259,"mannose",1
+"robust (step 4)","00030","Pentose phosphate pathway",4,0,1,"",1
+"robust (step 4)","00061","Fatty acid biosynthesis",7,0,1,"",1
+"robust (step 4)","00071","Fatty acid degradation",3,0,1,"",1
+"robust (step 4)","00190","Oxidative phosphorylation",3,0,1,"",1
+"robust (step 4)","00230","Purine metabolism",9,0,1,"",1
+"robust (step 4)","00240","Pyrimidine metabolism",8,0,1,"",1
+"robust (step 4)","00260","Glycine, serine and threonine metabolism",6,0,1,"",1
+"robust (step 4)","00270","Cysteine and methionine metabolism",5,0,1,"",1
+"robust (step 4)","00280","Valine, leucine and isoleucine degradation",5,0,1,"",1
+"robust (step 4)","00290","Valine, leucine and isoleucine biosynthesis",5,0,1,"",1
+"robust (step 4)","00330","Arginine and proline metabolism",7,0,1,"",1
+"robust (step 4)","00350","Tyrosine metabolism",4,0,1,"",1
+"robust (step 4)","00360","Phenylalanine metabolism",4,0,1,"",1
+"robust (step 4)","00410","beta-Alanine metabolism",4,0,1,"",1
+"robust (step 4)","00480","Glutathione metabolism",5,0,1,"",1
+"robust (step 4)","00500","Starch and sucrose metabolism",3,0,1,"",1
+"robust (step 4)","00561","Glycerolipid metabolism",5,0,1,"",1
+"robust (step 4)","00564","Glycerophospholipid metabolism",3,0,1,"",1
+"robust (step 4)","00640","Propanoate metabolism",3,0,1,"",1
+"robust (step 4)","00670","One carbon pool by folate",3,0,1,"",1
+"robust (step 4)","00760","Nicotinate and nicotinamide metabolism",4,0,1,"",1
+"robust (step 4)","00770","Pantothenate and CoA biosynthesis",4,0,1,"",1
+"robust (step 4)","00860","Porphyrin metabolism",3,0,1,"",1
+"robust (step 4)","00920","Sulfur metabolism",3,0,1,"",1
+"robust (step 4)","00970","Aminoacyl-tRNA biosynthesis",17,0,1,"",1
+"robust (step 4)","01040","Biosynthesis of unsaturated fatty acids",6,0,1,"",1
+"robust (step 4)","04080","Neuroactive ligand-receptor interaction",5,0,1,"",1
+"robust (step 4)","04148","Efferocytosis",3,0,1,"",1
+"robust (step 4)","04382","Cornified envelope formation",3,0,1,"",1
+"robust (step 4)","04723","Retrograde endocannabinoid signaling",3,0,1,"",1
+"robust (step 4)","04900","Neuroendocrine signaling pathway of hypothalamus-pituitary axis",4,0,1,"",1
+"robust (step 4)","04974","Protein digestion and absorption",19,0,1,"",1
+"robust (step 4)","04977","Vitamin digestion and absorption",5,0,1,"",1
+"robust (step 4)","04978","Mineral absorption",14,0,1,"",1
+"nominal p<0.05","00052","Galactose metabolism",10,6,0.052653311079745,"sucrose; glucose-1-phosphate; mannose; galactose; glycerol-3-galactoside; 3,6-anhydro-D-galactose",1
+"nominal p<0.05","00630","Glyoxylate and dicarboxylate metabolism",12,6,0.134395564151478,"alpha-ketoglutarate; glutamine; citric acid; glycolic acid; glyceric acid; aconitic acid",1
+"nominal p<0.05","00310","Lysine degradation",7,4,0.142630004132694,"alpha-ketoglutarate; lysine; acetoacetate; 5-aminovaleric acid",1
+"nominal p<0.05","00040","Pentose and glucuronate interconversions",10,5,0.171600679650009,"alpha-ketoglutarate; glucose-1-phosphate; xylulose NIST; ribitol; gluconic acid",1
+"nominal p<0.05","00020","Citrate cycle (TCA cycle)",5,3,0.182390344725372,"alpha-ketoglutarate; citric acid; aconitic acid",1
+"nominal p<0.05","00520","Amino sugar and nucleotide sugar metabolism",5,3,0.182390344725372,"glucose-1-phosphate; mannose; galactose",1
+"nominal p<0.05","00561","Glycerolipid metabolism",5,3,0.182390344725372,"glucose-1-phosphate; glyceric acid; glycerol-3-galactoside",1
+"nominal p<0.05","04922","Glucagon signaling pathway",5,3,0.182390344725372,"alpha-ketoglutarate; glucose-1-phosphate; citric acid",1
+"nominal p<0.05","00240","Pyrimidine metabolism",8,4,0.220060718697153,"glutamine; uracil; thymine; uridine",1
+"nominal p<0.05","00500","Starch and sucrose metabolism",3,2,0.236476308033353,"sucrose; glucose-1-phosphate",1
+"nominal p<0.05","00910","Nitrogen metabolism",3,2,0.236476308033353,"glutamine; hydroxylamine",1
+"nominal p<0.05","04964","Proximal tubule bicarbonate reclamation",3,2,0.236476308033353,"alpha-ketoglutarate; glutamine",1
+"nominal p<0.05","00053","Ascorbate and aldarate metabolism",6,3,0.285359431901283,"alpha-ketoglutarate; gluconic acid; saccharic acid",1
+"nominal p<0.05","00030","Pentose phosphate pathway",4,2,0.379318723949301,"glucose; glyceric acid",1
+"nominal p<0.05","04727","GABAergic synapse",4,2,0.379318723949301,"alpha-ketoglutarate; glutamine",1
+"nominal p<0.05","04742","Taste transduction",4,2,0.379318723949301,"sucrose; citric acid",1
+"nominal p<0.05","04977","Vitamin digestion and absorption",5,2,0.510604310098586,"nicotinamide; tocopherol alpha-",1
+"nominal p<0.05","00250","Alanine, aspartate and glutamate metabolism",9,3,0.590517111037612,"alpha-ketoglutarate; glutamine; citric acid",1
+"nominal p<0.05","00660","C5-Branched dibasic acid metabolism",6,2,0.623226749197238,"alpha-ketoglutarate; aconitic acid",1
+"nominal p<0.05","00470","D-Amino acid metabolism",16,5,0.623830094690898,"alpha-ketoglutarate; lysine; glutamine; proline; 5-aminovaleric acid",1
+"nominal p<0.05","00051","Fructose and mannose metabolism",3,1,0.686646346071491,"mannose",1
+"nominal p<0.05","00071","Fatty acid degradation",3,1,0.686646346071491,"1-hexadecanol",1
+"nominal p<0.05","00340","Histidine metabolism",3,1,0.686646346071491,"alpha-ketoglutarate",1
+"nominal p<0.05","00430","Taurine and hypotaurine metabolism",3,1,0.686646346071491,"alpha-ketoglutarate",1
+"nominal p<0.05","00564","Glycerophospholipid metabolism",3,1,0.686646346071491,"phosphoethanolamine",1
+"nominal p<0.05","04382","Cornified envelope formation",3,1,0.686646346071491,"glutamine",1
+"nominal p<0.05","00330","Arginine and proline metabolism",7,2,0.715554847785044,"proline; 5-aminovaleric acid",1
+"nominal p<0.05","00650","Butanoate metabolism",7,2,0.715554847785044,"alpha-ketoglutarate; acetoacetate",1
+"nominal p<0.05","00350","Tyrosine metabolism",4,1,0.789088886778889,"acetoacetate",1
+"nominal p<0.05","00410","beta-Alanine metabolism",4,1,0.789088886778889,"uracil",1
+"nominal p<0.05","00760","Nicotinate and nicotinamide metabolism",4,1,0.789088886778889,"nicotinamide",1
+"nominal p<0.05","00770","Pantothenate and CoA biosynthesis",4,1,0.789088886778889,"uracil",1
+"nominal p<0.05","00785","Lipoic acid metabolism",4,1,0.789088886778889,"alpha-ketoglutarate",1
+"nominal p<0.05","04976","Bile secretion",4,1,0.789088886778889,"alpha-ketoglutarate",1
+"nominal p<0.05","00230","Purine metabolism",9,2,0.845454575986728,"glutamine; inosine",1
+"nominal p<0.05","00280","Valine, leucine and isoleucine degradation",5,1,0.858710030948964,"acetoacetate",1
+"nominal p<0.05","00400","Phenylalanine, tyrosine and tryptophan biosynthesis",5,1,0.858710030948964,"shikimic acid",1
+"nominal p<0.05","00220","Arginine biosynthesis",10,2,0.888377720595508,"alpha-ketoglutarate; glutamine",1
+"nominal p<0.05","00260","Glycine, serine and threonine metabolism",6,1,0.905806687299309,"glyceric acid",1
+"nominal p<0.05","04974","Protein digestion and absorption",19,4,0.919993464373021,"lysine; glutamine; proline; p-cresol",1
+"nominal p<0.05","05230","Central carbon metabolism in cancer",19,4,0.919993464373021,"alpha-ketoglutarate; glutamine; proline; citric acid",1
+"nominal p<0.05","02010","ABC transporters",31,7,0.940010864282026,"lysine; glutamine; sucrose; proline; mannose; inosine; uridine",1
+"nominal p<0.05","00970","Aminoacyl-tRNA biosynthesis",17,3,0.956364630781099,"lysine; glutamine; proline",1
+"nominal p<0.05","04978","Mineral absorption",14,2,0.972842991188501,"glutamine; proline",1
+"nominal p<0.05","00061","Fatty acid biosynthesis",7,0,1,"",1
+"nominal p<0.05","00190","Oxidative phosphorylation",3,0,1,"",1
+"nominal p<0.05","00270","Cysteine and methionine metabolism",5,0,1,"",1
+"nominal p<0.05","00290","Valine, leucine and isoleucine biosynthesis",5,0,1,"",1
+"nominal p<0.05","00360","Phenylalanine metabolism",4,0,1,"",1
+"nominal p<0.05","00480","Glutathione metabolism",5,0,1,"",1
+"nominal p<0.05","00640","Propanoate metabolism",3,0,1,"",1
+"nominal p<0.05","00670","One carbon pool by folate",3,0,1,"",1
+"nominal p<0.05","00860","Porphyrin metabolism",3,0,1,"",1
+"nominal p<0.05","00920","Sulfur metabolism",3,0,1,"",1
+"nominal p<0.05","01040","Biosynthesis of unsaturated fatty acids",6,0,1,"",1
+"nominal p<0.05","04080","Neuroactive ligand-receptor interaction",5,0,1,"",1
+"nominal p<0.05","04148","Efferocytosis",3,0,1,"",1
+"nominal p<0.05","04723","Retrograde endocannabinoid signaling",3,0,1,"",1
+"nominal p<0.05","04900","Neuroendocrine signaling pathway of hypothalamus-pituitary axis",4,0,1,"",1

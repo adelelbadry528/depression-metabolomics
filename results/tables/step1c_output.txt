@@ -1,0 +1,53 @@
+
+[a] Subject index <= 50 versus group (factor table, all samples)
+
+ PLASMA 
+           group
+index_le_50 G1_Score0 G2_Score50
+      FALSE         0         49
+      TRUE         48          0
+
+ CSF 
+           group
+index_le_50 G1_Score0 G2_Score50
+      FALSE         0         49
+      TRUE         48          0
+
+[b] Duplicate metabolite pairs: log10(first) - log10(second) across samples
+
+ PLASMA 
+  butane-2_3-diol NIST vs butane-2,3-diol NIST mean diff = -0.0000 | SD of diff = 0.0004
+  2_3-dihydroxypyridine vs 2,3-dihydroxypyridine mean diff = -0.0001 | SD of diff = 0.0011
+  2_3-dihydroxybutanoic acid NIST vs 2,3-dihydroxybutanoic acid NIST mean diff =  0.0000 | SD of diff = 0.0010
+  1_5-anhydroglucitol vs 1,5-anhydroglucitol mean diff =  0.0000 | SD of diff = 0.0000
+
+ CSF 
+  3_6-anhydro-D-glucose vs 3,6-anhydro-D-glucose mean diff =  0.0001 | SD of diff = 0.0008
+  3_6-anhydro-D-galactose vs 3,6-anhydro-D-galactose mean diff =  0.0001 | SD of diff = 0.0008
+  2_3-dihydroxypyridine vs 2,3-dihydroxypyridine mean diff = -0.0002 | SD of diff = 0.0013
+  2_3-dihydroxybutanoic acid NIST vs 2,3-dihydroxybutanoic acid NIST mean diff = -0.0001 | SD of diff = 0.0005
+  1_5-anhydroglucitol vs 1,5-anhydroglucitol mean diff =  0.0000 | SD of diff = 0.0000
+
+[c] Pairing permutation test
+Shared metabolites: 119 | matched index pairs: 91 
+Observed median r: 0.0460
+Null (permuted) median r: mean = -0.0004 | 95th percentile = 0.0246 | max = 0.0464
+Empirical p-value: 0.0020 (B = 1000)
+
+[d] Run date x group (samples with data) and Fisher exact test
+
+ PLASMA 
+        
+         G1_Score0 G2_Score50
+  140319        22         21
+  140320        18         27
+  140321         8          1
+Fisher exact p-value: 0.0261 
+
+ CSF 
+        
+         G1_Score0 G2_Score50
+  140317        20         25
+  140318        23         21
+  140319         4          1
+Fisher exact p-value: 0.306 

@@ -1,0 +1,106 @@
+
+==============================================================================
+PLASMA
+==============================================================================
+Metabolites: after name-based dedup = 149 | after near-duplicate removal = 143 
+Near-duplicate decisions (review these):
+                           kept                 dropped r kept_has_kegg
+                 ornithine 4tms               ornithine 1          TRUE
+                     oleic acid            elaidic acid 1          TRUE
+ 2,4-diaminobutyric acid minor1 2,4-diaminobutyric acid 1          TRUE
+             isothreonic acid 1        isothreonic acid 1          TRUE
+                       fucose 1                  fucose 1          TRUE
+                      maltose 1                 maltose 1          TRUE
+ dropped_has_kegg
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+            FALSE
+
+Flagged samples (T2 99% on PC1-2 or PC1-3): 3 
+          sample      group run_date
+ 140319ajlsa21_2  G1_Score0   140319
+ 140319ajlsa10_3 G2_Score50   140319
+ 140320ajlsa23_1 G2_Score50   140320
+Sparse run dates (< 3 samples in a group): 140321 
+
+Samples in model: 97 | G1 = 48 | G2 = 49 
+Primary model (PQN, group + run date): FDR < 0.05: 6 | nominal p < 0.05: 27 | robust: 6 of 143 metabolites
+FDR < 0.05 counts in each sensitivity analysis:
+     median_norm         sum_norm     excl_flagged  excl_sparse_day 
+               8                6                6                3 
+no_day_covariate 
+               7 
+Among FDR < 0.05 in primary: up in Group 2 = 3 | down = 3 
+
+Top 15 by p-value (primary model):
+             metabolite  logFC  P.Value adj.P.Val robust
+           nicotinamide  0.859 1.91e-05   0.00273   TRUE
+  2-ketoisocaproic acid  0.667 1.71e-04   0.01220   TRUE
+               squalene  0.637 5.07e-04   0.02182   TRUE
+             oxoproline -0.370 7.11e-04   0.02182   TRUE
+          threonic acid -0.569 8.41e-04   0.02182   TRUE
+          glutaric acid -0.446 9.15e-04   0.02182   TRUE
+ trans-4-hydroxyproline -0.279 4.45e-03   0.09100  FALSE
+      tocopherol alpha- -0.267 9.14e-03   0.16334  FALSE
+           stearic acid  0.191 1.39e-02   0.19829  FALSE
+              maltose 1  0.394 1.51e-02   0.19829  FALSE
+          glutamic acid  0.472 1.53e-02   0.19829  FALSE
+            cholesterol -0.254 1.77e-02   0.21111  FALSE
+     heptadecanoic acid  0.170 2.40e-02   0.24586  FALSE
+                sucrose  0.739 2.41e-02   0.24586  FALSE
+          aspartic acid  0.378 2.83e-02   0.25492  FALSE
+
+Permutation check (labels shuffled within run date, B = 200):
+  nominal p<0.05: mean 7.2, max 22 (observed 27)
+  FDR<0.05      : mean 0.06, max 2 (observed 6)
+
+==============================================================================
+CSF
+==============================================================================
+Metabolites: after name-based dedup = 162 | after near-duplicate removal = 158 
+Near-duplicate decisions (review these):
+               kept          dropped       r kept_has_kegg dropped_has_kegg
+ isothreonic acid 1 isothreonic acid 1.00000          TRUE            FALSE
+           fucose 1           fucose 1.00000          TRUE            FALSE
+          maltose 1          maltose 1.00000          TRUE            FALSE
+         oleic acid     elaidic acid 0.99999          TRUE            FALSE
+
+Flagged samples (T2 99% on PC1-2 or PC1-3): 2 
+          sample     group run_date
+ 140317ajlsa49_1 G1_Score0   140317
+ 140318ajlsa49_3 G1_Score0   140318
+Sparse run dates (< 3 samples in a group): 140319 
+
+Samples in model: 94 | G1 = 47 | G2 = 47 
+Primary model (PQN, group + run date): FDR < 0.05: 12 | nominal p < 0.05: 43 | robust: 12 of 158 metabolites
+FDR < 0.05 counts in each sensitivity analysis:
+     median_norm         sum_norm     excl_flagged  excl_sparse_day 
+              25               13               13               14 
+no_day_covariate 
+              11 
+Among FDR < 0.05 in primary: up in Group 2 = 5 | down = 7 
+
+Top 15 by p-value (primary model):
+               metabolite  logFC  P.Value adj.P.Val robust
+            xylulose NIST -0.679 3.74e-08  5.91e-06   TRUE
+ glycerol-alpha-phosphate  0.895 3.34e-07  2.64e-05   TRUE
+            shikimic acid -1.589 6.32e-06  3.33e-04   TRUE
+      alpha-ketoglutarate  0.377 4.60e-05  1.82e-03   TRUE
+  3,6-anhydro-D-galactose -0.614 5.97e-05  1.89e-03   TRUE
+      dehydroabietic acid  0.235 2.16e-04  5.70e-03   TRUE
+              citric acid  0.658 4.80e-04  1.08e-02   TRUE
+    3,6-anhydro-D-glucose -0.534 6.58e-04  1.30e-02   TRUE
+                  mannose -0.336 1.08e-03  1.90e-02   TRUE
+            gluconic acid -0.331 1.27e-03  2.00e-02   TRUE
+            hydroxylamine  0.392 1.66e-03  2.38e-02   TRUE
+            aminomalonate -0.363 1.85e-03  2.43e-02   TRUE
+            glycolic acid -0.343 4.98e-03  5.78e-02  FALSE
+           isocitric acid  0.472 5.12e-03  5.78e-02  FALSE
+                  thymine  0.320 7.48e-03  6.91e-02  FALSE
+
+Permutation check (labels shuffled within run date, B = 200):
+  nominal p<0.05: mean 7.7, max 38 (observed 43)
+  FDR<0.05      : mean 0.10, max 12 (observed 12)

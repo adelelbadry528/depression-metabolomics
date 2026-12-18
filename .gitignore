@@ -1,0 +1,14 @@
+# Personal notes
+project_walkthrough.md
+
+# Run logs
+results/logs/
+
+# R / OS
+.Rhistory
+.Rproj.user/
+*.rds
+*.RData
+.DS_Store
+Thumbs.db
+desktop.ini

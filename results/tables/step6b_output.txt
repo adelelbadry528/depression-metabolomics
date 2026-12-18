@@ -1,0 +1,22 @@
+
+==================== PLASMA ====================
+Scores vs run date WITHIN each group (Kruskal-Wallis p):
+  G1_Score0 | Comp 1: p = 0.254 (n = 48, run dates = 3)
+  G1_Score0 | Comp 2: p = 0.000178 (n = 48, run dates = 3)
+  G2_Score50 | Comp 1: p = 0.337 (n = 49, run dates = 3)
+  G2_Score50 | Comp 2: p = 0.0797 (n = 49, run dates = 3)
+
+Run-date adjustment inside CV = FALSE: Q2 = 0.137 | balanced accuracy = 0.701 | median permuted Q2 = -0.370 | perm p = 0.000999
+
+Run-date adjustment inside CV = TRUE: Q2 = 0.032 | balanced accuracy = 0.672 | median permuted Q2 = -0.440 | perm p = 0.003
+
+==================== CSF ====================
+Scores vs run date WITHIN each group (Kruskal-Wallis p):
+  G1_Score0 | Comp 1: p = 0.109 (n = 47, run dates = 3)
+  G1_Score0 | Comp 2: p = 0.000806 (n = 47, run dates = 3)
+  G2_Score50 | Comp 1: p = 0.0212 (n = 47, run dates = 3)
+  G2_Score50 | Comp 2: p = 0.0285 (n = 47, run dates = 3)
+
+Run-date adjustment inside CV = FALSE: Q2 = 0.359 | balanced accuracy = 0.773 | median permuted Q2 = -0.330 | perm p = 0.000999
+
+Run-date adjustment inside CV = TRUE: Q2 = 0.372 | balanced accuracy = 0.765 | median permuted Q2 = -0.373 | perm p = 0.000999
