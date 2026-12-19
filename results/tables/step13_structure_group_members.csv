@@ -1,0 +1,187 @@
+"metabolite_name","pubchem_id","group"
+"1-monoolein",5283468,1
+"1-monopalmitin",14900,1
+"1-monostearin",24699,1
+"arachidonic acid",444899,1
+"azelaic acid",2266,1
+"behenic acid",8215,1
+"beta-sitosterol",222284,1
+"capric acid",2969,1
+"caprylic acid",379,1
+"cholesterol",5997,1
+"dodecanol",8193,1
+"heptadecanoic acid",10465,1
+"isoheptadecanoic acid NIST",164860,1
+"isothreonic acid 1",5280363,1
+"lauric acid",3893,1
+"linoleic acid",5280450,1
+"myristic acid",11005,1
+"octadecanol",8221,1
+"oleic acid",445639,1
+"palmitic acid",985,1
+"palmitoleic acid",445638,1
+"pelargonic acid",8158,1
+"stearic acid",5281,1
+"tocopherol gamma-",92729,1
+"1-hexadecanol",2682,1
+"arachidic acid",10467,1
+"cerotinic acid",10469,1
+"nonadecanoic acid",12591,1
+"2,4-diaminobutyric acid minor1",134490,2
+"2-hydroxyvaleric acid",98009,2
+"3-aminoisobutyric acid",64956,2
+"alanine",5950,2
+"beta-alanine",239,2
+"cysteine",5862,2
+"ethanolamine",700,2
+"glycine",750,2
+"hydroxylamine",787,2
+"lactamide",94220,2
+"methionine",6137,2
+"N-methylalanine",5288725,2
+"phosphate",1004,2
+"phosphoethanolamine",1015,2
+"taurine",1123,2
+"urea",1176,2
+"2-deoxytetronic acid",150929,3
+"2-hydroxybutanoic acid",11266,3
+"3-hydroxybutyric acid",441,3
+"glyceric acid",439194,3
+"glycerol",753,3
+"glycolic acid",757,3
+"hydroxycarbamate NIST",16639161,3
+"lactic acid",612,3
+"oxalic acid",971,3
+"serine",5951,3
+"threonine",6288,3
+"butane-2,3-diol NIST",262,3
+"2,3-dihydroxybutanoic acid NIST",250402,3
+"2-deoxyerythritol",18302,3
+"erythronic acid lactone",5325915,3
+"threose",5460672,3
+"2-hydroxyglutaric acid",43,4
+"alpha-ketoglutarate",51,4
+"glutamic acid",33032,4
+"glutamine",5961,4
+"glutaric acid",743,4
+"methionine sulfoxide",158980,4
+"n-acetylglutamate",70914,4
+"2-ketoisocaproic acid",70,5
+"pyruvic acid",1060,5
+"3-phosphoglycerate",724,6
+"glycerol-alpha-phosphate",754,6
+"aconitic acid",643757,7
+"uric acid",1175,7
+"adenosine-5-monophosphate",6083,8
+"alloxanoic acid NIST",94146,9
+"aminomalonate",100714,9
+"creatinine",588,9
+"maleimide",10935,9
+"parabanic acid NIST",67126,9
+"acetoacetate",96,9
+"malonic acid",867,9
+"thymine",1135,9
+"uracil",1174,9
+"xanthine",1188,9
+"asparagine",6267,10
+"aspartic acid",5960,10
+"cysteine-glycine",439498,10
+"fumaric acid",444972,10
+"malic acid",525,10
+"N-acetylglycine NIST",10972,10
+"oxoproline",7405,10
+"succinic acid",1110,10
+"citramalic acid",1081,10
+"itaconic acid",811,10
+"benzoic acid",243,11
+"hippuric acid",464,11
+"nicotinamide",936,11
+"nicotinic acid",938,11
+"p-cresol",2879,11
+"phenylalanine",6140,11
+"phenylethylamine",1001,11
+"tyrosine",6057,11
+"2,3-dihydroxypyridine",28115,11
+"acetophenone NIST",7410,11
+"putrescine",1049,11
+"citric acid",311,12
+"isocitric acid",5318532,12
+"3-hydroxy-3-methylglutaric acid",1662,12
+"citrulline",9750,13
+"lysine",5962,13
+"N-acetylornithine",439232,13
+"ornithine 4tms",6262,13
+"pipecolinic acid",849,13
+"piperidone",12665,13
+"proline",145742,13
+"5-aminovaleric acid",138,13
+"adipic acid",196,13
+"butyrolactam NIST",12025,13
+"epsilon-caprolactam",7768,13
+"ornithine",6262,13
+"conduritol-beta-epoxide",9989541,14
+"erythritol",222285,14
+"fructose",439709,14
+"fucose 1",439650,14
+"gluconic acid",6857417,14
+"glucose",64689,14
+"glycerol-3-galactoside",16048618,14
+"hexitol",6251,14
+"hexuronic acid",152867,14
+"lactulose",3278275,14
+"levoglucosan",2724705,14
+"lyxitol",439255,14
+"maltose 1",439186,14
+"mannitol",6251,14
+"mannose",18950,14
+"myo-inositol",892,14
+"pseudo uridine",15047,14
+"quinic acid",6508,14
+"ribonic acid",5460677,14
+"ribose",5779,14
+"shikimic acid",8742,14
+"sorbitol",5780,14
+"sucrose",5988,14
+"threitol",169019,14
+"threonic acid",151152,14
+"uridine",6029,14
+"xylitol",6912,14
+"xylose",135191,14
+"xylulose NIST",22253,14
+"1,5-anhydroglucitol",64960,14
+"2-ketoglucose dimethylacetal NIST",159630,14
+"ascorbic acid",54670067,14
+"deoxypentitol",270738,14
+"erythronic acid",2781043,14
+"galactonic acid",128869,14
+"galactose",439357,14
+"glucoheptulose",439645,14
+"glucose-1-phosphate",65533,14
+"inosine",6021,14
+"inositol-4-monophosphate",440043,14
+"lyxose",65550,14
+"N-acetyl-D-galactosamine",440552,14
+"n-acetyl-d-hexosamine",24139,14
+"N-acetylmannosamine",644170,14
+"pinitol",164619,14
+"saccharic acid",607,14
+"3,6-anhydro-D-glucose",16069993,14
+"3,6-anhydro-D-galactose",16069996,14
+"cystine",595,15
+"histidine",6274,16
+"hypoxanthine",790,17
+"indole-3-acetate",802,18
+"indole-3-lactate",92904,18
+"N-acetyl-5-hydroxytryptamine",903,18
+"tryptophan",6305,18
+"phthalic acid",1017,18
+"isoleucine",6306,19
+"valine",6287,19
+"leucine",6106,20
+"trans-4-hydroxyproline",825,20
+"trans-4-hydroxyproline",5810,20
+"pyrophosphate",1023,21
+"squalene",5280370,22
+"tocopherol alpha-",638015,23
+"dehydroabietic acid",15618,24
+"s(-)-willardiine",5123,25

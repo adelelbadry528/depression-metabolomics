@@ -1,0 +1,19 @@
+"tissue","metabolite","median_intensity","intensity_percentile","logFC","adj.P.Val","adj.P.Val_drop_low20","adj.P.Val_drop_low40"
+"plasma","glutaric acid",86.8,1,-0.446,0.0218,NA,NA
+"plasma","nicotinamide",167,10,0.859,0.00273,NA,NA
+"plasma","squalene",349,29,0.637,0.0218,0.0233,NA
+"plasma","threonic acid",3640,68,-0.569,0.0218,0.0302,0.0251
+"plasma","2-ketoisocaproic acid",4550,71,0.667,0.0122,0.0138,0.0134
+"plasma","oxoproline",110000,96,-0.37,0.0218,0.0277,0.0251
+"csf","alpha-ketoglutarate",152,8,0.377,0.00182,NA,NA
+"csf","aminomalonate",171,12,-0.363,0.0243,NA,NA
+"csf","3,6-anhydro-D-glucose",226,18,-0.534,0.013,NA,NA
+"csf","3,6-anhydro-D-galactose",227,18,-0.614,0.00189,NA,NA
+"csf","glycerol-alpha-phosphate",483,37,0.895,2.64e-05,1.79e-05,NA
+"csf","dehydroabietic acid",810,45,0.235,0.0057,0.00985,0.00825
+"csf","gluconic acid",825,46,-0.331,0.02,0.0224,0.035
+"csf","xylulose NIST",893,47,-0.679,5.91e-06,5.26e-06,9.86e-06
+"csf","shikimic acid",1240,52,-1.589,0.000333,0.00028,0.000504
+"csf","hydroxylamine",12100,78,0.392,0.0238,0.0312,0.0234
+"csf","mannose",93200,92,-0.336,0.019,0.0204,0.0234
+"csf","citric acid",179000,94,0.658,0.0108,0.00985,0.00825

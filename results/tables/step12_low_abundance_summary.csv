@@ -1,0 +1,5 @@
+"tissue","filter","metabolites","FDR_hits","primary_hits_measured","primary_hits_still_FDR"
+"plasma","drop lowest 20%",114,4,4,4
+"plasma","drop lowest 40%",86,3,3,3
+"csf","drop lowest 20%",126,8,8,8
+"csf","drop lowest 40%",95,8,7,7

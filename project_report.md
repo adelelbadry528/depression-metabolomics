@@ -233,7 +233,7 @@ Scripts (scripts/): 00_helpers_mwtab.R, 00_peek_matrices.R, 01_inspect_data.R, 0
 - Check the source publications for the group definitions and for any medication or clinical data.
 - Review hydroxylamine, aminomalonate and 3,6-anhydro-D-glucose in HMDB and the literature.
 
-The CSF sensitivity analysis without exogenous compounds, the leave-one-run-date-out analysis, PLS-DA with more CV repeats and a chemical-class enrichment were added afterwards as steps 8 to 10 (scripts 08-10; summary in README.md).
+The CSF sensitivity analysis without exogenous compounds, the leave-one-run-date-out analysis, PLS-DA with more CV repeats and a chemical-class enrichment were added afterwards as steps 8 to 10, followed by an elastic net with nested cross-validation (step 11), a low-abundance filter sensitivity check (step 12) and a structure-similarity (ChemRICH-style) set enrichment (step 13). Scripts 08-13; results in README.md.
 
 ## Appendix A. Data and code issues found and resolved
 

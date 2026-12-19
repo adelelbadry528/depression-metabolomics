@@ -1,0 +1,62 @@
+Metabolites with a PubChem CID: 186 | structures read: 184 
+Structure groups:25| with >= 3 metabolites: 11
+
+======================================================================
+PLASMA
+======================================================================
+Metabolites tested in step 4: 143 | with a structure group: 142 
+Groups tested: 10 | FDR < 0.05: 1 
+
+ size n_up n_down median_logFC        p     FDR
+    7    3      4       -0.007 0.000668 0.00668
+    9    3      6       -0.072 0.012200 0.06090
+   24   15      9        0.073 0.021300 0.07110
+   30   21      9        0.065 0.045400 0.11400
+   16    5     11       -0.135 0.065800 0.13200
+    5    4      1        0.125 0.087900 0.14700
+    8    2      6       -0.015 0.145000 0.20700
+    4    0      4       -0.093 0.332000 0.40200
+   13    8      5        0.041 0.362000 0.40200
+    7    3      4       -0.002 0.564000 0.56400
+                                                            metabolites
+ glutaric acid; glutamic acid; alpha-ketoglutarate; n-acetylglutamate; 
+ nicotinamide; phenylalanine; hippuric acid; p-cresol; phenylethylamine
+ stearic acid; cholesterol; heptadecanoic acid; behenic acid; palmitic 
+ threonic acid; maltose 1; sucrose; glycerol-3-galactoside; shikimic ac
+ taurine; lactamide; hydroxylamine; alanine; glycine; 2-hydroxyvaleric 
+ maleimide; parabanic acid NIST; aminomalonate; alloxanoic acid NIST; c
+ oxoproline; aspartic acid; N-acetylglycine NIST; succinic acid; cystei
+ N-acetyl-5-hydroxytryptamine; tryptophan; indole-3-acetate; indole-3-l
+ 3-hydroxybutyric acid; serine; oxalic acid; threonine; 2-hydroxybutano
+ proline; pipecolinic acid; N-acetylornithine; lysine; piperidone; orni
+
+======================================================================
+CSF
+======================================================================
+Metabolites tested in step 4: 158 | with a structure group: 156 
+Groups tested: 10 | FDR < 0.05: 1 
+
+ size n_up n_down median_logFC        p      FDR
+   47   18     29       -0.075 1.05e-06 1.05e-05
+    8    5      3        0.035 1.37e-02 6.65e-02
+    3    2      1        0.472 2.51e-02 6.65e-02
+    8    5      3        0.056 2.66e-02 6.65e-02
+   10    6      4        0.059 2.24e-01 4.05e-01
+   14    5      9       -0.063 2.43e-01 4.05e-01
+   23   14      9        0.020 3.03e-01 4.34e-01
+    7    3      4       -0.008 3.73e-01 4.49e-01
+   12    8      4        0.019 4.04e-01 4.49e-01
+    8    3      5       -0.029 4.55e-01 4.55e-01
+                                                            metabolites
+ xylulose NIST; shikimic acid; 3,6-anhydro-D-galactose; 3,6-anhydro-D-g
+ aminomalonate; thymine; acetoacetate; uracil; xanthine; creatinine; ma
+           citric acid; isocitric acid; 3-hydroxy-3-methylglutaric acid
+ citramalic acid; itaconic acid; malic acid; fumaric acid; oxoproline; 
+ proline; lysine; 5-aminovaleric acid; adipic acid; ornithine; citrulli
+ glycolic acid; glyceric acid; 2-deoxyerythritol; threose; 2,3-dihydrox
+ 1-hexadecanol; azelaic acid; isothreonic acid 1; stearic acid; palmiti
+ alpha-ketoglutarate; glutamine; glutaric acid; n-acetylglutamate; meth
+ hydroxylamine; phosphoethanolamine; methionine; lactamide; glycine; al
+ p-cresol; nicotinamide; putrescine; benzoic acid; acetophenone NIST; t
+null device 
+          1 

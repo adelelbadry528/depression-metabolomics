@@ -1,0 +1,58 @@
+
+======================================================================
+PLASMA
+======================================================================
+Metabolites: 143 | primary FDR hits: 6 
+Drop lowest 20% (114 metabolites left): 4 FDR hits | primary hits still measured: 4, still FDR < 0.05: 4 | new hits: none
+Drop lowest 40% (86 metabolites left): 3 FDR hits | primary hits still measured: 3, still FDR < 0.05: 3 | new hits: none
+
+Primary FDR hits with their intensity percentile (NA = removed by that filter):
+            metabolite median_intensity intensity_percentile  logFC adj.P.Val
+         glutaric acid             86.8                    1 -0.446   0.02180
+          nicotinamide            167.0                   10  0.859   0.00273
+              squalene            349.0                   29  0.637   0.02180
+         threonic acid           3640.0                   68 -0.569   0.02180
+ 2-ketoisocaproic acid           4550.0                   71  0.667   0.01220
+            oxoproline         110000.0                   96 -0.370   0.02180
+ adj.P.Val_drop_low20 adj.P.Val_drop_low40
+                   NA                   NA
+                   NA                   NA
+               0.0233                   NA
+               0.0302               0.0251
+               0.0138               0.0134
+               0.0277               0.0251
+
+======================================================================
+CSF
+======================================================================
+Metabolites: 158 | primary FDR hits: 12 
+Drop lowest 20% (126 metabolites left): 8 FDR hits | primary hits still measured: 8, still FDR < 0.05: 8 | new hits: none
+Drop lowest 40% (95 metabolites left): 8 FDR hits | primary hits still measured: 7, still FDR < 0.05: 7 | new hits: isocitric acid
+
+Primary FDR hits with their intensity percentile (NA = removed by that filter):
+               metabolite median_intensity intensity_percentile  logFC
+      alpha-ketoglutarate              152                    8  0.377
+            aminomalonate              171                   12 -0.363
+    3,6-anhydro-D-glucose              226                   18 -0.534
+  3,6-anhydro-D-galactose              227                   18 -0.614
+ glycerol-alpha-phosphate              483                   37  0.895
+      dehydroabietic acid              810                   45  0.235
+            gluconic acid              825                   46 -0.331
+            xylulose NIST              893                   47 -0.679
+            shikimic acid             1240                   52 -1.589
+            hydroxylamine            12100                   78  0.392
+                  mannose            93200                   92 -0.336
+              citric acid           179000                   94  0.658
+ adj.P.Val adj.P.Val_drop_low20 adj.P.Val_drop_low40
+  1.82e-03                   NA                   NA
+  2.43e-02                   NA                   NA
+  1.30e-02                   NA                   NA
+  1.89e-03                   NA                   NA
+  2.64e-05             1.79e-05                   NA
+  5.70e-03             9.85e-03             8.25e-03
+  2.00e-02             2.24e-02             3.50e-02
+  5.91e-06             5.26e-06             9.86e-06
+  3.33e-04             2.80e-04             5.04e-04
+  2.38e-02             3.12e-02             2.34e-02
+  1.90e-02             2.04e-02             2.34e-02
+  1.08e-02             9.85e-03             8.25e-03
